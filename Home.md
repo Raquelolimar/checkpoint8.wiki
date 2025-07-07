@@ -1,4 +1,4 @@
-# ** BLUCLES EN JAVASCRIPT **
+# **BLUCLES EN JAVASCRIPT**
 En JavaScript  como en otros lenguajes vamos a prestar atención a lo bucles. Una de la forma más común de usar estos bucles es que JavaScript recorre colecciones de datos.  
 
 Hay tres tipos de bucles; los tradicionales, el bucle for... in y el bucle funcional forEarch.  
