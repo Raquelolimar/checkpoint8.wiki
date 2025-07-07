@@ -22,7 +22,7 @@ for (player in players) {
 
 Esto nos devolvería los cuatro nombres de nuestros jugadores.
 
-// Pedri 
+   Pedri 
    Gabi
    Raphina
    Lamine  
@@ -35,7 +35,9 @@ Esto nos devolvería los cuatro nombres de nuestros jugadores.
 
 El bucle **_for_** se utiliza para repetir una o más instrucciones un determinado número de veces. De entre todos los bucles, el FOR se suele utilizar cuando sabemos seguro el número de veces que queremos que se ejecute.
 
-La sintaxis de **_for_** es que dentro hay que incluir una expresión completa con tres argumentos (un valor inicial, una condición y una expresión final o acción). Ponemos tres expresiones y una declaración final.  
+La sintaxis de **_for_** es que dentro y entre paréntesis hay que incluir una expresión completa con tres argumentos (un valor inicial, una condición y una expresión final o acción). Ponemos tres expresiones y una declaración final. 
+
+El primer elemento dentro del bucle se ejecuta solamente al empezar la iteración 
 
 Puedes interrumpir el bucle utilizando la sentencia _break_. Además, también puedes saltar a la siguiente iteración del bucle mediante la sentencia _continue_.  
 
