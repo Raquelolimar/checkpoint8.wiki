@@ -25,7 +25,13 @@ Esto nos devolvería los cuatro nombres de nuestros jugadores.
    Pedri 
    Gabi
    Raphina
-   Lamine  
+   Lamine 
+Aquí player no representa el valor, representa el índice. Si dijéramos solo console.log (player) nos daría como resultado:
+
+[ '0' ]
+[ '1' ]
+[ '2' ]
+[ '3' ]  
 
   
 
@@ -70,10 +76,32 @@ d
 e
 4  
 
-Primero ponemos una variable que se usará durante el bucle, luego una condición que significa que queremos que el bucle continúe hasta que no se cumpla la condición y finalmente un incrementador  
+Primero ponemos una variable que se usará durante el bucle, luego una condición que significa que queremos que el bucle continúe hasta que no se cumpla la condición y finalmente un incrementador.  
+
+Otro ejemplo con la lista de jugadores de antes dentro de la variable players:
+~~~
+var players = [
+    'Pedri',
+    'Gabi',
+    'Raphina',
+    'Lamine'
+];
+~~~  
+
+
+
+Creamos otra variable:  
+
+
+~~~
+for var i = 0
+~~~  
+
+
+Dentro de ella creamos una condición (  
   
 
-En el siguiente ejemplo recorremos un array que contiene varias letras y mostramos en la consola tanto la letra como el índice de la iteración actual.  
+ 
 
  
 
