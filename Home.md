@@ -1,5 +1,5 @@
 # **BLUCLES EN JAVASCRIPT**
-En JavaScript  como en otros lenguajes vamos a prestar atención a lo bucles. Una de la forma más común de usar estos bucles es que JavaScript recorre colecciones de datos.  
+En JavaScript, como en otros lenguajes, vamos a prestar atención a los bucles. Una de la forma más común de usar estos bucles es que JavaScript recorre colecciones de datos.  
 
 Hay tres tipos de bucles; los tradicionales, el bucle for... in y el bucle funcional forEarch.  
 
@@ -25,7 +25,9 @@ Esto nos devolvería los cuatro nombres de nuestros jugadores.
    Pedri 
    Gabi
    Raphina
-   Lamine 
+   Lamine  
+
+ 
 Aquí player no representa el valor, representa el índice. Si dijéramos solo console.log (player) nos daría como resultado:
 
 [ '0' ]
@@ -39,13 +41,13 @@ Aquí player no representa el valor, representa el índice. Si dijéramos solo c
 
 ## **for**  
 
-El bucle **_for_** se utiliza para repetir una o más instrucciones un determinado número de veces. De entre todos los bucles, el FOR se suele utilizar cuando sabemos seguro el número de veces que queremos que se ejecute.
+El bucle **_for_** se utiliza para repetir una o más instrucciones un determinado número de veces. De entre todos los bucles, el **_for_** se suele utilizar cuando sabemos seguro el número de veces que queremos que se ejecute.
 
 La sintaxis de **_for_** es que dentro y entre paréntesis hay que incluir una expresión completa con tres argumentos (un valor inicial, una condición y una expresión final o acción). Ponemos tres expresiones y una declaración final. 
 
-El primer elemento dentro del bucle se ejecuta solamente al empezar la iteración 
+El primer elemento dentro del bucle se ejecuta solamente al empezar la iteración.
 
-Puedes interrumpir el bucle utilizando la sentencia _break_. Además, también puedes saltar a la siguiente iteración del bucle mediante la sentencia _continue_.  
+ 
 
 En el siguiente ejemplo recorremos un array que contiene varias letras y mostramos en la consola tanto la letra como el índice de la iteración actual.  
 
@@ -98,7 +100,29 @@ for var i = 0
 ~~~  
 
 
-Dentro de ella creamos una condición (  
+Dentro de ella creamos una condición ( i tiene que ser menor que la longitud de la lista players)  Es el elemento que se debe cumplir para que continúe la ejecución del bucle.
+
+~~~
+for var i= 0; i<players.length;
+~~~  
+
+Esta condición al repetirse con cada iteración, comprobará si es verdadera. Si es así continuará y en cuanto sea falso saldrá del bucle.  
+
+La longitud de nuestra lista es 4. Con el bucle recorremos toda la lista hasta que "i" (que empieza en 0) sea mayor o igual que la longitud de los jugadores. Mientras que "i" sea menor que 4 continuará.  
+
+Para que cambie nos falta un elemento que será el incrementador ("i ++). Con cada iteración, cada vez que pasamos por el bucle ("i" empieza en 0), primero empieza en cero, la siguiente vez será uno, si todo sigue siendo cierto seguirá... hasta que "i" sea igual o mayor de 4 (que es la longitud de nuestra lista). El último elemento sirve para indicar los cambios que queramos ejecutar en las variables cada vez que termina la iteración del bucle, antes de comprobar si se debe seguir ejecutando. 
+
+~~~
+for (var i= 0; i<players.length; i ++) {
+   console.log(players[i]);
+}
+~~~  
+
+
+Puedes interrumpir el bucle utilizando la sentencia _break_. Además, también puedes saltar a la siguiente iteración del bucle mediante la sentencia _continue_. 
+
+Este bucle es muy potente, ya que en una sola línea podemos indicar muchas cosas distintas y muy variadas, lo que permite una rápida configuración del bucle y una versatilidad enorme.
+  
   
 
  
