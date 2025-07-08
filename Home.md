@@ -212,6 +212,12 @@ Vamos a seguir con nuestro ejemplo de jugadores.
 
 
 ```
+var players = [
+    'Pedri',
+    'Gabi',
+    'Raphina',
+    'Lamine'
+];
 
 var x=0;
 While(x<players.lenght) {
@@ -226,12 +232,6 @@ Si ejecutamos esto así, lanzará un bucle infinito porque no tenemos nada que c
 Recordar que con el tradicional bucle **_for_** el último elemento era un incrementador, así que ahora también tenemos que crear manualmente un incrementador después de `players[x]`.  
 
 ```
-var players = [
-    'Pedri',
-    'Gabi',
-    'Raphina',
-    'Lamine'
-];
 var x=0;
 While(x<players.lenght) {
   console.log(players[x]; i ++)
