@@ -75,8 +75,10 @@ for (let i = 0; i < letras.length; i++) {
 ~~~  
 Esto nos daría como resultado.  
 
-a
-0
+a  
+
+0  
+
 b
 1
 c
