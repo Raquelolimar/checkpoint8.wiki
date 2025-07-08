@@ -2,6 +2,9 @@
 ![Captura de pantalla 2025-07-08 174545](https://github.com/user-attachments/assets/b199e649-a71e-44db-8435-2f74f65c41fa)
 
 
+<img src="https://github.com/user-attachments/assets/b199e649-a71e-44db-8435-2f74f65c41fa" width="300" alt="Captura de pantalla">
+
+
 # **BLUCLES EN JAVASCRIPT**  
 
 ![Captura de pantalla 2025-07-08 174636](https://github.com/user-attachments/assets/13c8951b-c08c-4ff7-a419-5372bb197464)
