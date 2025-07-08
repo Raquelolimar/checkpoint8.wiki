@@ -6,7 +6,7 @@
 
 # **BLUCLES EN JAVASCRIPT**  
 
-<img src ="https://github.com/user-attachments/assets/13c8951b-c08c-4ff7-a419-5372bb197464" alt = "js" width= "700">
+<img src ="https://github.com/user-attachments/assets/13c8951b-c08c-4ff7-a419-5372bb197464" alt = "js" width= "600">
 
 Los bucles ofrecen una forma rápida y sencilla de hacer algo repetidamente. Puedes pensar en un bucle como un juego en el que dices a alguien que dé X pasos en una dirección y luego Y pasos en otra.  
 
@@ -346,18 +346,111 @@ Si has utilizado saludar en otras partes de tu código, puede que te sorprenda l
 
 **_Let_** no contamina el espacio de ámbito global. Es más específico que **_var_**.  
 
-Sólo estará disponible en la función en la que se pone, no puede aparecer en otros lugares.     
+Sólo estará disponible en la función en la que se pone, no puede aparecer en otros lugares.  
+**_Let_** puede modificarse pero no volver a declararse. A diferencia de _**var**_, una variable _**let**_ no puede ser re-declarada dentro de su ámbito.  
+
+Esto funciona:  
+
+~~~
+let saludar = "dice Hola";
+    saludar = "dice Hola también";
+~~~  
+
+Esto nos dará error:  
+
+~~~
+    let saludar = "dice Hola";
+    let saludar = "dice Hola tambien"; // error: Identifier 'saludar' has already been declared
+~~~  
+
+Aquí tampoco tendremos error porque ambas instancias son tratadas como variables diferentes, ya que tienen ámbitos diferentes.  
+
+~~~
+ let saludar = "dice Hola";
+    if (true) {
+        let saludar = "dice Hola tambien";
+        console.log(saludar); // "dice Hola también"
+    }
+    console.log(saludar); // "dice Hola"
+~~~  
+   
   
 
+Este hecho hace que **_let_** sea una mejor opción que **_var_**. Cuando se utiliza **_let_**, no hay que preocuparse de sí se ha utilizado un nombre para una variable antes, puesto que una variable solo existe dentro de su ámbito.  
 
+## **CONST**  
+
+Las variables que van asociadas a **_const_** mantienen valores constantes.  
+
+Al igual que las declaraciones **let**, solamente se puede acceder a las declaraciones **_const_** dentro del bloque en el que fueron declaradas.  
+
+No se puede actualizar ni volver a declarar. **_Const_** debe ser inicializada en el momento de la declaración.  
+
+~~~
+ const saludar = {
+        mensaje: "dice Hola",
+        datos: 2
+    }
+console.log(saludar);
+~~~
  
+Como no queremos siempre tener la capacidad de redefinir nuestras variables **_const_** es muy adecuado. Nos da herramientas más útil que los otros.  
+
+Vamos a ver un ejemplo poniendo primero **_let_** para ver la diferencia. 
+
+~~~
+let city= "Vitoria";
+  console.log(city); // Vitoria
+
+city = "Bilbao";
+  console.log(city);  
+~~~  
+
+Nos da los dos resultados.   
+
+Vitoria<br>
+Bilbao  
+
+Poniendo **_const_** arriba en vez de **_let_** sólo devuelve "Vitoria", aunque tratemos de enviar algo a `console.log` no funciona.  
+
+# **FUNCIÓN FLECHA**  
+![Captura de pantalla 2025-07-09 015143](https://github.com/user-attachments/assets/7aa5ae80-0d24-4e6a-bf1a-eca8b9426843)
+
+Las funciones de flecha se pueden usar de la misma manera que las expresiones de función. Es una versión más corta y efectiva. Nos dan el mismo resultado que las expresiones de función pero es una de las cosas más importantes de aprender en JavaScript moderno. Por lo que es una forma nueva y muy popular actualmente.  
+
+![Captura de pantalla 2025-07-09 015245](https://github.com/user-attachments/assets/ff881e81-1d37-467e-9c83-31bca38fe337)
 
 
+La forma más sencilla de utilizarlas y su sintaxis (el signo de "igual más el signo de "mayor que" ) :  
 
+~~~
+holaMundo= () => {console.log('empezamos');}
+holaMundo();
+~~~  
 
+Esto nos dará como resultado `empezamos`.  
 
-  
-  
+La función flecha siempre tiene que estar almacenada dentro de una variable y se ejecuta de inmediato. Al poner la función flecha el código que vayamos a incluir dentro tiene que estar entre corchetes {}. Luego llamamos a "holaMundo" de la misma forma que llamamos a una función.  
+
+Las funciones con flecha son como funciones anónimas, en lugar de añadir el nombre de la función, sólo ponemos los paréntesis "()" seguidos de una flecha y seguido de lo que queremos ejecutar.  
+
+~~~
+primerNombre = pNombre => {console.log(pNombre.toUpperCase());}
+primerNombre ("Ibai");
+~~~  
+
+primerNombre es la función y pasamos un único argumento, la flecha y dentro de los corchetes el argumento.  
+
+Toman los parámetros a la izquierda de =>, los evalúan y devuelven la expresión del lado derecho.  
+
+Si hay más de un argumento tienen que estar dentro de paréntesis()  
+
+~~~
+nombreCompleto = (pNombre, uNombre) => {console.log(`${pNombre} ${uNombre}`);
+   nombreCompleto("Ibai", "Gonzalez");
+~~~  
+
+Una función flecha no es más que otra manera de definir una función.
 
  
 
