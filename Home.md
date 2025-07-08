@@ -5,7 +5,7 @@
 # **BLUCLES EN JAVASCRIPT**  
 
 ![Captura de pantalla 2025-07-08 174636](https://github.com/user-attachments/assets/13c8951b-c08c-4ff7-a419-5372bb197464)
-
+img src =(https://github.com/user-attachments/assets/13c8951b-c08c-4ff7-a419-5372bb197464 alt = "js" width= "200")
 
 Los bucles ofrecen una forma rápida y sencilla de hacer algo repetidamente. Puedes pensar en un bucle como un juego en el que dices a alguien que dé X pasos en una dirección y luego Y pasos en otra.  
 
