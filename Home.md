@@ -1,4 +1,11 @@
+
+![Captura de pantalla 2025-07-08 174545](https://github.com/user-attachments/assets/b199e649-a71e-44db-8435-2f74f65c41fa)
+
+
 # **BLUCLES EN JAVASCRIPT**  
+
+![Captura de pantalla 2025-07-08 174636](https://github.com/user-attachments/assets/13c8951b-c08c-4ff7-a419-5372bb197464)
+
 
 Los bucles ofrecen una forma rápida y sencilla de hacer algo repetidamente. Puedes pensar en un bucle como un juego en el que dices a alguien que dé X pasos en una dirección y luego Y pasos en otra.  
 
@@ -6,8 +13,7 @@ Hay muchos diferentes tipos de bucles, pero esencialmente, todos hacen lo mismo:
 
 
 En JavaScript, como en otros lenguajes, vamos a prestar atención a los bucles. Una de la forma más común de usar estos bucles es que JavaScript recorre colecciones de datos.  
-
-Hay tres tipos de bucles; los tradicionales, el bucle for... in y el bucle funcional forEarch.  
+  
 
 En JavaScript los bucles (loops) son utilizados para realizar tareas repetitivas con base en una condición. Las condiciones típicamente devuelven true (verdadero) o false(falso) al ser evaluados. El bucle continuará ejecutándose hasta que la condición devuelva false.  
 
@@ -49,7 +55,10 @@ Aquí player no representa el valor, representa el índice. Si dijéramos solo c
 
 
 
-## **for**  
+## **for** 
+
+ 
+![Captura de pantalla 2025-07-08 174518](https://github.com/user-attachments/assets/ca84f1a1-f4b1-48b2-8671-550e018ef571)
 
 El bucle **_for_** se utiliza para repetir una o más instrucciones un determinado número de veces. De entre todos los bucles, el **_for_** se suele utilizar cuando sabemos seguro el número de veces que queremos que se ejecute.
 
@@ -146,7 +155,7 @@ Utilizando bucle **for** tradicional para recorrer una colección (array) sería
 
 ~~~
 const numeros = [1, 2, 3];
-  for (i=0; i<numeros.lenght; i ++) {
+  for (i=0; i<numeros.length; i ++) {
   console.log(numeros[i]);
 }
 ~~~  
@@ -219,22 +228,22 @@ var players = [
     'Lamine'
 ];
 
-var x=0;
-While(x<players.lenght) {
-  console.log(players[x])
+var i=0;
+while(i<players.length) {
+  console.log(players[i])
 };
 ```  
 
-Coge el índice porque en este caso "x" está funcionando como índex.  
+Coge el índice porque en este caso "i" está funcionando como índex.  
 
 Si ejecutamos esto así, lanzará un bucle infinito porque no tenemos nada que cambie el valor de "x".  
 
-Recordar que con el tradicional bucle **_for_** el último elemento era un incrementador, así que ahora también tenemos que crear manualmente un incrementador después de `players[x]`.  
+Recordar que con el tradicional bucle **_for_** el último elemento era un incrementador, así que ahora también tenemos que crear manualmente un incrementador después de `players[i]`.  
 
 ```
-var x=0;
-While(x<players.lenght) {
-  console.log(players[x]; i ++)
+var i=0;
+while(i<players.length) {
+  console.log(players[i]; i ++)
 };
 ```  
 
@@ -242,10 +251,107 @@ Así, cada vez que pase por el bucle va a aumentar, va a volver a subir a `while
 
 El resultado es el mismo que antes.  
 
+* Después del primer pase:
    Pedri<br>
    Gabi<br>
    Raphina<br>
+   Lamine  
+ 
+* Después del segundo pase:
+   Gabi<br>
+   Raphina"<br>
    Lamine 
+
+* Después del tercer pase:
+   Raphina<br>
+   Lamine  
+
+## **do while**  
+
+La sintaxis para usar este bucle es similar al anterior **_while_** pero al revés. Primero ponemos la variable y justo después "do". La parte donde ponemos el bucle **_while_** iría al final del código, después de la expresión, fuera del bucle, detrás del incrementador.  
+
+Donde antes teníamos "while" ahora sólo ponemos "do". Esto va a dar un comportamiento algo diferente. Con el bucle **_do_** la condición se comprueba después de la iteración (después de **_while_**). El bucle **_while_** al contrario comprueba primero la condición.  
+
+~~~
+var i=0;
+do {
+  console.log(players[i]); i ++;
+}while(i<players.length)
+~~~  
+
+Esto funciona de la misma forma que antes. Pero si pondríamos que la variable sea igual a 23 (recordar que sólo tenemos 4) nos va a dar "undefined".  
+
+~~~
+var i=23;
+do {
+  console.log(players[i]); i ++;
+}while(i<players.length)
+~~~  
+
+`undefined`  
+
+Si pondríamos esto en un bucle **_while_** no nos imprimiría nada.  
+
+~~~
+var i=23;
+while(i<players.length) {
+  console.log(players[i]); i ++;
+};
+```   
+
+**_while_** comprueba primero la condición.  
+
+Con el bucle **_do while_** siempre se pasará por el programa al menos una vez. Este bucle hace algo que ninguna puede hacer porque puede ejecutar y garantizar que se ejecutará al menos una vez.  
+
+Un ejemplo bueno es en programas de juegos, donde al construirlo quieres que por lo menos el proceso se ejecute una vez y si sigue ganando puede comprobarlo en las condiciones "while" y seguir adelante.  
+
+# **DIFERENCIAS ENTRE CONST, LET, VAR**  
+
+## **VAR**  
+
+
+Tenemos diferentes tipos de variables en JavaScript. Hace años sólo teníamos que preocuparnos por la palabra clave "**var**" y después de ella poner el nombre que quisiéramos darle a la variable. Las declaraciones "var" eran las que mandaban antes de llegar al JavaScript moderno. Sin embargo, hay problemas asociados a las variables declaradas con var. Por eso fue necesario que surgieran nuevas formas de declarar variables. Esto provocó que "var" se convirtiera en una variable global y empezamos a tener algunos problemas. 
+
+~~~
+var saludar = "hey hola";
+function nuevaFuncion() {
+  var hola= "hola";
+~~~  
+
+"Saludar" tiene ámbito global porque existe fuera de la función, mientras que "hola" tiene ámbito local (no podemos acceder a ella fuera de la función).  
+
+~~~
+console.log(hola)
+~~~  
+
+Nos daría error. Hola is not defined. Porque "hola" no está disponible fuera de la función.  
+
+Las variables con **_var_** se pueden volver a declarar y modificar . Podemos hacer esto dentro del mismo ámbito y no obtendremos error.  
+
+~~~
+var saludar ="hey hola";
+var saludar="dice hola también";
+~~~     
+
+Si quieres redefinir saludar, se puede convertir en un problema cuando no te das cuenta de que la variable saludar ha sido definida antes.  
+
+
+Puede que accidentalmente cambies el valor en algún lado del programa y se actualiza ese valor. Pero otra parte del programa esperaba que no se hubiera actualizado. (Esto causa muchos errores). las declaraciones "var" eran las que mandaban. Sin embargo, hay problemas asociados a las variables declaradas con **_var_**.  
+Si has utilizado saludar en otras partes de tu código, puede que te sorprenda la salida que puedes obtener. Esto probablemente causará muchos errores en tu código. Por eso son necesarios _**let y const**_.  
+
+## **LET**  
+
+**_Let_** es ahora preferible para la declaración de variables. Es una mejora de las declaraciones con **_var_**. También resuelve el problema que  acabamos de ver con "var".  
+
+**_Let_** no contamina el espacio de ámbito global. Es más específico que **_var_**.  
+
+Sólo estará disponible en la función en la que se pone, no puede aparecer en otros lugares.     
+  
+
+
+ 
+
+
 
 
 
