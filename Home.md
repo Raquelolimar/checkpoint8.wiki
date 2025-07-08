@@ -1,14 +1,13 @@
 
-![Captura de pantalla 2025-07-08 174545](https://github.com/user-attachments/assets/b199e649-a71e-44db-8435-2f74f65c41fa)
+![Captura de pantalla 2025-07-08 224640](https://github.com/user-attachments/assets/44ccfa40-935c-4551-b097-4480cca4e420)
+<img src= "https://github.com/user-attachments/assets/44ccfa40-935c-4551-b097-4480cca4e420" alt="titulo" width="500">
 
 
-<img src="https://github.com/user-attachments/assets/b199e649-a71e-44db-8435-2f74f65c41fa" width="300" alt="Captura de pantalla">
 
 
 # **BLUCLES EN JAVASCRIPT**  
 
-![Captura de pantalla 2025-07-08 174636](https://github.com/user-attachments/assets/13c8951b-c08c-4ff7-a419-5372bb197464)
-<img src ="https://github.com/user-attachments/assets/13c8951b-c08c-4ff7-a419-5372bb197464" alt = "js" width= "200">
+<img src ="https://github.com/user-attachments/assets/13c8951b-c08c-4ff7-a419-5372bb197464" alt = "js" width= "500">
 
 Los bucles ofrecen una forma rápida y sencilla de hacer algo repetidamente. Puedes pensar en un bucle como un juego en el que dices a alguien que dé X pasos en una dirección y luego Y pasos en otra.  
 
