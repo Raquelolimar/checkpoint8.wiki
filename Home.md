@@ -30,9 +30,9 @@ for (player in players) {
 
 Esto nos devolvería los cuatro nombres de nuestros jugadores.
 
-   Pedri/ 
-   Gabi/
-   Raphina/
+   Pedri<br>
+   Gabi<br>
+   Raphina<br>
    Lamine  
 
  
