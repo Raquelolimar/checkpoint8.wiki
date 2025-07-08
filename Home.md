@@ -1,4 +1,10 @@
-# **BLUCLES EN JAVASCRIPT**
+# **BLUCLES EN JAVASCRIPT**  
+
+Los bucles ofrecen una forma rápida y sencilla de hacer algo repetidamente. Puedes pensar en un bucle como un juego en el que dices a alguien que dé X pasos en una dirección y luego Y pasos en otra.  
+
+Hay muchos diferentes tipos de bucles, pero esencialmente, todos hacen lo mismo: repiten una acción varias veces.
+
+
 En JavaScript, como en otros lenguajes, vamos a prestar atención a los bucles. Una de la forma más común de usar estos bucles es que JavaScript recorre colecciones de datos.  
 
 Hay tres tipos de bucles; los tradicionales, el bucle for... in y el bucle funcional forEarch.  
@@ -6,6 +12,8 @@ Hay tres tipos de bucles; los tradicionales, el bucle for... in y el bucle funci
 En JavaScript los bucles (loops) son utilizados para realizar tareas repetitivas con base en una condición. Las condiciones típicamente devuelven true (verdadero) o false(falso) al ser evaluados. El bucle continuará ejecutándose hasta que la condición devuelva false.  
 
 ## **for in**  
+
+Permite obtener los índices de una estructura en cada iteración.
 
 ~~~ 
 var players = [
@@ -121,7 +129,18 @@ for (var i= 0; i<players.length; i ++) {
 
 Puedes interrumpir el bucle utilizando la sentencia _break_. Además, también puedes saltar a la siguiente iteración del bucle mediante la sentencia _continue_. 
 
-Este bucle es muy potente, ya que en una sola línea podemos indicar muchas cosas distintas y muy variadas, lo que permite una rápida configuración del bucle y una versatilidad enorme.
+Este bucle es muy potente, ya que en una sola línea podemos indicar muchas cosas distintas y muy variadas, lo que permite una rápida configuración del bucle y una versatilidad enorme.  
+
+## **forEach**  
+
+Es un bucle más funcional, se llama a una colección y da la posibilidad de colocar dentro un objeto, o dentro de una función.  
+
+~~~
+players.forEach(function(element) {
+   console.log(element);
+
+});
+~~~
   
   
 
