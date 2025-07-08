@@ -30,18 +30,19 @@ for (player in players) {
 
 Esto nos devolvería los cuatro nombres de nuestros jugadores.
 
-   Pedri 
-   Gabi
-   Raphina
+   Pedri/ 
+   Gabi/
+   Raphina/
    Lamine  
 
  
 Aquí player no representa el valor, representa el índice. Si dijéramos solo console.log (player) nos daría como resultado:
 
-[ '0' ]
-[ '1' ]
-[ '2' ]
-[ '3' ]  
+[ '0' ]/
+[ '1' ]/
+[ '2' ]/
+[ '3' ]/  
+ 
 
   
 
@@ -75,18 +76,17 @@ for (let i = 0; i < letras.length; i++) {
 ~~~  
 Esto nos daría como resultado.  
 
-a  
-
-0  
-
-b
-1
-c
-2
-d
-3
-e
+a/  
+0/ 
+b/
+1/
+c/
+2/
+d/
+3/
+e/
 4  
+  
 
 Primero ponemos una variable que se usará durante el bucle, luego una condición que significa que queremos que el bucle continúe hasta que no se cumpla la condición y finalmente un incrementador.  
 
