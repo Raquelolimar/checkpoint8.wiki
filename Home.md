@@ -135,12 +135,63 @@ Este bucle es muy potente, ya que en una sola línea podemos indicar muchas cosa
 
 Es un bucle más funcional, se llama a una colección y da la posibilidad de colocar dentro un objeto, o dentro de una función.  
 
+El método **forEach()** ejecuta la función indicada una vez por cada elemento de la colección (array) y en orden.  
+
+No hay forma de detener o cortar un bucle **forEach()** que no sea lanzar una excepción.  
+
+Utilizando bucle **for** tradicional para recorrer una colección (array) sería así:  
+
+~~~
+const numeros = [1, 2, 3];
+  for (i=0; i<numeros.lenght; i ++) {
+  console.log(numeros[i]);
+}
+~~~  
+
+Ahora, ¿porqué es diferente **forEach()** ?  
+
+El método **forEach()**, como ya hemos dicho, también se utiliza para recorrer una colección pero utiliza una función diferente al clásico bucle **for**.  
+
+**ForEach()** pasa una función anónima para cada elemento del array.  
+
+~~~
+numeros.forEach(function() {
+  //código
+});
+~~~  
+
+La función se ejecutará para cada elemento. Debe tomar al menos un parámetro que represente los elementos del array.  
+
+~~~
+numeros.forEach(function(número) {
+  console.log(número);
+});
+~~~  
+
+También podemos hacerlo con la función flecha para simplificar código.  
+
+~~~
+numeros.forEach(function(número => console.log(número));
+~~~  
+
+El resultado sería el mismo. 
+1
+2
+3
+ 
+
+    
+En el ejemplo de players = [ "Pedri", "Gabi", "Raphina", "Lamine"]  
+
+
 ~~~
 players.forEach(function(element) {
    console.log(element);
 
 });
-~~~
+~~~  
+
+
   
   
 
