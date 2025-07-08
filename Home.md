@@ -195,6 +195,59 @@ players.forEach(function(element) {
 });
 ~~~  
 
+## **While** 
+
+Este bucle (y el siguiente que vamos a analizar **_do while_**) no es tan popular. Se utiliza mucho menos que los otros bucles.  
+ 
+Este bucle no tiene el mismo tipo de configuración que tiene un bucle **_for_** tradicional, donde puedes poner la variable dentro de la propia expresión de la función.  
+
+Ahora tendríamos que declarar la variable fuera `var x= 0;`. Puedes llamar a tu variable como quieras. 
+
+Al declarar la variable fuera del bucle puedes tener acceso a ella siempre que quieras, incluso en otros momentos de tu programa. Aunque esto no es algo que seguramente quieras hacer de manera habitual.   
+
+Una vez declarada la variable crear el bucle **_while_** es muy similar (su sintaxis) a crear un condicional con el bucle **_for_**.<br>  
+
+Vamos a seguir con nuestro ejemplo de jugadores.  
+
+
+
+```
+
+var x=0;
+While(x<players.lenght) {
+  console.log(players[x])
+};
+```  
+
+Coge el índice porque en este caso "x" está funcionando como índex.  
+
+Si ejecutamos esto así, lanzará un bucle infinito porque no tenemos nada que cambie el valor de "x".  
+
+Recordar que con el tradicional bucle **_for_** el último elemento era un incrementador, así que ahora también tenemos que crear manualmente un incrementador después de `players[x]`.  
+
+```
+var players = [
+    'Pedri',
+    'Gabi',
+    'Raphina',
+    'Lamine'
+];
+var x=0;
+While(x<players.lenght) {
+  console.log(players[x]; i ++)
+};
+```  
+
+Así, cada vez que pase por el bucle va a aumentar, va a volver a subir a `while`, va a comprobar si es menor que la longitud de la variable "players" ( que como ya sabíamos era 4) y si es correcto va a seguir adelante. Tan pronto como el resultado sea igual o mayor que 4 se detendrá la ejecución.  
+
+El resultado es el mismo que antes.  
+
+   Pedri<br>
+   Gabi<br>
+   Raphina<br>
+   Lamine 
+
+
 
   
   
