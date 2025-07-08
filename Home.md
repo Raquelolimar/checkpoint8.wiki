@@ -38,10 +38,11 @@ Esto nos devolvería los cuatro nombres de nuestros jugadores.
  
 Aquí player no representa el valor, representa el índice. Si dijéramos solo console.log (player) nos daría como resultado:
 
-[ '0' ]/
-[ '1' ]/
-[ '2' ]/
-[ '3' ]/  
+[ '0' ]<br>
+[ '1' ]<br>
+[ '2' ]<br>
+[ '3' ]  
+
  
 
   
@@ -76,15 +77,15 @@ for (let i = 0; i < letras.length; i++) {
 ~~~  
 Esto nos daría como resultado.  
 
-a/  
-0/ 
-b/
-1/
-c/
-2/
-d/
-3/
-e/
+a<br>
+0<br> 
+b<br>
+1<br>
+c<br>
+2<br>
+d<br>
+3<br>
+e<br>
 4  
   
 
@@ -177,13 +178,14 @@ numeros.forEach(function(número => console.log(número));
 ~~~  
 
 El resultado sería el mismo. 
-1
-2
+
+1<br>
+2<br>
 3
  
 
     
-En el ejemplo de players = [ "Pedri", "Gabi", "Raphina", "Lamine"]  
+En el ejemplo de `players = [ "Pedri", "Gabi", "Raphina", "Lamine"]`  
 
 
 ~~~
