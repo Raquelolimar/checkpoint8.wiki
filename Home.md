@@ -211,7 +211,7 @@ Este bucle (y el siguiente que vamos a analizar **_do while_**) no es tan popula
  
 Este bucle no tiene el mismo tipo de configuración que tiene un bucle **_for_** tradicional, donde puedes poner la variable dentro de la propia expresión de la función.  
 
-Ahora tendríamos que declarar la variable fuera `var x= 0;`. Puedes llamar a tu variable como quieras. 
+Ahora tendríamos que declarar la variable fuera `var i= 0;`. Puedes llamar a tu variable como quieras. 
 
 Al declarar la variable fuera del bucle puedes tener acceso a ella siempre que quieras, incluso en otros momentos de tu programa. Aunque esto no es algo que seguramente quieras hacer de manera habitual.   
 
@@ -253,18 +253,18 @@ Así, cada vez que pase por el bucle va a aumentar, va a volver a subir a `while
 
 El resultado es el mismo que antes.  
 
-* Después del primer pase:
+* Después del primer pase:<br>
    Pedri<br>
    Gabi<br>
    Raphina<br>
    Lamine  
  
-* Después del segundo pase:
+* Después del segundo pase:<br>
    Gabi<br>
    Raphina"<br>
    Lamine 
 
-* Después del tercer pase:
+* Después del tercer pase:<br>
    Raphina<br>
    Lamine  
 
@@ -299,7 +299,7 @@ var i=23;
 while(i<players.length) {
   console.log(players[i]); i ++;
 };
-```   
+~~~
 
 **_while_** comprueba primero la condición.  
 
