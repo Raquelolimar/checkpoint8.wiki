@@ -221,7 +221,7 @@ Vamos a seguir con nuestro ejemplo de jugadores.
 
 
 
-```
+~~~
 var players = [
     'Pedri',
     'Gabi',
@@ -233,7 +233,7 @@ var i=0;
 while(i<players.length) {
   console.log(players[i])
 };
-```  
+~~~  
 
 Coge el índice porque en este caso "i" está funcionando como índex.  
 
@@ -241,12 +241,13 @@ Si ejecutamos esto así, lanzará un bucle infinito porque no tenemos nada que c
 
 Recordar que con el tradicional bucle **_for_** el último elemento era un incrementador, así que ahora también tenemos que crear manualmente un incrementador después de `players[i]`.  
 
-```
+~~~
 var i=0;
 while(i<players.length) {
   console.log(players[i]; i ++)
 };
-```  
+~~~
+  
 
 Así, cada vez que pase por el bucle va a aumentar, va a volver a subir a `while`, va a comprobar si es menor que la longitud de la variable "players" ( que como ya sabíamos era 4) y si es correcto va a seguir adelante. Tan pronto como el resultado sea igual o mayor que 4 se detendrá la ejecución.  
 
