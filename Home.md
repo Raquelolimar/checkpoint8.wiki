@@ -451,7 +451,101 @@ nombreCompleto = (pNombre, uNombre) => {console.log(`${pNombre} ${uNombre}`);
    nombreCompleto("Ibai", "Gonzalez");
 ~~~  
 
-Una función flecha no es más que otra manera de definir una función.
+Una función flecha no es más que otra manera de definir una función.  
+
+## **DECONSTRUCCIÓN DE VARIABLES**  
+
+Deconstrucción es la capacidad de intercambiar valores de variables. Antes había que crear variables temporales para simplemente cambiar los roles de las variables.  
+
+~~~
+let persona1 = "Alba";
+let persona2 = "Ibai".  
+~~~ 
+
+Una vez que asignamos un nombre a la variable persona1 no se podría intercambiar   
+
+
+## **OPERADOR DE EXTENSIÓN EN JAVASCRIPT**  
+
+Es una herramienta muy poderosa. Se puede usar en muchos de los marcos de JavaScript más populares.   
+
+La sintaxis es `...` (tres puntos seguidos por algún tipo de palabra 
+
+El operador de extensión (spread operator) en JavaScript es una característica súper útil introducida en ES6 que te permite expandir un elemento iterable (como un array o una cadena) en lugares donde se esperan cero o más argumentos (para llamadas a funciones) o elementos (para literales de array) o pares clave-valor (para literales de objeto). 
+
+1. Con Arrays  
+
+Es uno de los usos más comunes. Se puede usar para copiar arrays, concatenar arrays, añadir elementos..  
+
+  
+* Creamos una copia:  
+
+
+~~~
+const numeros1= [1, 2, 3];
+const numerosCopia = [...numeros1]; 
+
+console.log(numerosCopia);
+console.log(numeros1=== numerosCopia); // false (son arrays diferentes)
+~~~  
+Nos da la copia [1, 2, 3] aunque al ser una copia no tienen el mismo código de situación en el programa. Cada array tiene su referencia única.  
+
+Si haríamos esto utilizando **_slice_**  
+
+~~~
+const numeros1= numerosCopia.slice();
+console.log(numeros1);
+~~~  
+
+Nos da: <br>  
+
+[ 1, 2, 3 ]  
+
+Es una manera adecuada de copiar una colección pero ahora se usa el operador de extensión que es lo ideal. Hacen exactamente lo mismo pero actualmente se usa el operador. Son dos formas de conseguir el mismo resultado.  
+
+ 
+* Añade elementos  
+
+Antes se podía usar "push" para agregar elementos en una matriz, nos daría lo siguiente `[1, 2, 3 , [23, 10]]. Agregaba otra matriz dentro de la primera. Empuja una nueva matriz porque JavaScript no entendía que quieres añadirla.  
+~~~
+let numeros1 = [1, 2, 3];
+let otros = [23, 10];
+console.log(numeros1.push(otros));
+~~~  
+
+
+ Por eso aparece el operador de programación (...) colocado delante de la variable, encuentra los elementos nuevos y los agrega a la matriz.
+~~~
+let numeros1 = [1, 2, 3];
+let otros = [23,10];
+const numeros = [...numeros1, ...otros];
+console.log(numeros);
+~~~ 
+
+Nos dará [ 1, 2, 3, 23, 10 ]  
+
+* Argumentos de función  
+
+Tenemos una serie de valores y queremos ver cual es el mayor. (Vamos a usar la biblioteca Math.max). Si ponemos una matriz con una serie de números y usamos el operador de extensión, va a tomar cada elemento de la matriz y lo convierte en argumento de una función.  
+
+Tenemos una matriz `[2,4,6,90,230] y la almacenamos en "total" . Si ponemos el operador, lo que hace JavaScript es que toma todo lo que está en la colección y lo convierte en un conjunto de elementos. (Pasa de ser `...[2,4,6,90,230]` a ser `2,4,6,90,230`. Ya no pasamos un sólo argumento de función, estamos pasando cinco enteros.  
+
+~~~
+const total = [2, 4, 6, 90, 230];
+console.log(Math.max(...total)); 
+~~~  
+
+Nos da como resultado "230".   
+
+Si haríamos esto sin el "operador" nos daría un resultado nulo. Porque antes JavaScript entendía que esto era un argumento de función (es una matriz) no un número. Por eso daría "null". 
+~~~
+const total = [2, 4, 6, 90, 230];
+console.log(Math.max(total));
+~~~  
+
+Nos da "NaN".  
+
+
 
  
 
