@@ -608,9 +608,9 @@ Primero definimos el objeto "libro" con sus propiedades. `const {titulo, autor,.
 El título y el autor van a ser variables específicas ( no van a cambiar). Pero en otrosDatos no sabemos el número exacto de elementos que queremos añadir por lo que lo añadimos con el **_operador_**. Éste recoge todas las propiedades restantes, editorial y publicación y las agrupa en un nuevo objeto llamado "otroDatos".  
 
 El resultado será:
-` Todo muere
-Juan Gómez Jurado
-{ editorial: 'Anna Puig', 'publicación': 2024 }`  
+``` Todo muere<br>
+Juan Gómez Jurado<br>
+{ editorial: 'Anna Puig', 'publicación': 2024 }```  
 
 
 
