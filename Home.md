@@ -464,7 +464,7 @@ let jugador2 = "Ibai".
 
 LO que queremos hacer es cambiar los roles de estas variables. 
 
-![Captura de pantalla 2025-07-10 125016](https://github.com/user-attachments/assets/ee33f4fd-e7df-4c05-82e0-ab9bc40dfdb7)
+
 <img src= "https://github.com/user-attachments/assets/ee33f4fd-e7df-4c05-82e0-ab9bc40dfdb7" alt = "intercambio jugadores" width= "600">
 
 Una vez que asignamos un nombre a la variable persona1 no se podría intercambiar.  
@@ -529,10 +529,34 @@ Resultado es el mismo de antes:
 jugador1: "Ibai"
 jugador2: "Alba".  
 
-<img width="716" height="588" alt="Captura de pantalla 2025-07-10 124604" src="https://github.com/user-attachments/assets/81a0abd9-7894-40d9-9ab8-aec646d07d1a" />
-<img width="716" height="588" alt="Captura de pantalla 2025-07-10 124604" src="https://github.com/user-attachments/assets/8c2233d1-2f27-44d6-97ab-7fc7b264be06" />
 
-<img src = "" alt = " intercambio personas" width= "600">
+<img width="600" height="588" alt="Captura de pantalla 2025-07-10 124604" src="https://github.com/user-attachments/assets/8c2233d1-2f27-44d6-97ab-7fc7b264be06" />  
+
+La desestructuración hace que tu código sea mucho más limpio y fácil de leer, permite extraer valores de arrays u objetos y asignarlos a nuevas variables de una manera más concisa y legible.  
+
+Ejemplo nuevo utilizando matrices. La definimos como "ganadoresLiga" que contiene tres valores de cadena "Barcelona", "Madrid", "Bilbao".  
+
+<img width="600" height="672" alt="Captura de pantalla 2025-07-10 140128" src="https://github.com/user-attachments/assets/97e8751e-ed42-495d-a02b-f05631306b4d" />
+
+
+~~~
+
+const ganadoresLiga = ["Barcelona", "Madrid", "Bilbao"];
+const [campeón] = ganadoresLiga;
+console.log("El campeón es:", campeón);
+~~~  
+
+El resultado sería:  
+
+~~~
+El campeón es: Barcelona
+~~~  
+
+`const [campeón] = ganadoresLiga;` Aquí creamos la deconstrucción. Lo que ponemos en el lado izquierdo (campeón) le estamos diciendo a JavaScript que tome el primer elemento de nuestra matriz "ganadoresLiga". Y así asigna el valor a una nueva variable constante llamada "campeón". Los demás elementos del conjunto ("Madrid", "Bilbao") son simplemente ignorados en esta desestructuración. La desestructuración permite extraer fácilmente solo los valores específicos que se necesitan de un array. Hace que el código sea limpio y fácil de leer. 
+
+
+
+
 
 
 ## **OPERADOR DE EXTENSIÓN EN JAVASCRIPT**  
