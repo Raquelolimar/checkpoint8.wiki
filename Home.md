@@ -415,12 +415,13 @@ Bilbao
 Poniendo **_const_** arriba en vez de **_let_** sólo devuelve "Vitoria", aunque tratemos de enviar algo a `console.log` no funciona.  
 
 # **FUNCIÓN FLECHA**  
-![Captura de pantalla 2025-07-09 015143](https://github.com/user-attachments/assets/7aa5ae80-0d24-4e6a-bf1a-eca8b9426843)
+
+<img src="https://github.com/user-attachments/assets/7aa5ae80-0d24-4e6a-bf1a-eca8b9426843" alt ="flecha" width= "600">
 
 Las funciones de flecha se pueden usar de la misma manera que las expresiones de función. Es una versión más corta y efectiva. Nos dan el mismo resultado que las expresiones de función pero es una de las cosas más importantes de aprender en JavaScript moderno. Por lo que es una forma nueva y muy popular actualmente.  
 
-![Captura de pantalla 2025-07-09 015245](https://github.com/user-attachments/assets/ff881e81-1d37-467e-9c83-31bca38fe337)
 
+<img src= "https://github.com/user-attachments/assets/ff881e81-1d37-467e-9c83-31bca38fe337" alt= "función" width= "600">
 
 La forma más sencilla de utilizarlas y su sintaxis (el signo de "igual más el signo de "mayor que" ) :  
 
@@ -536,7 +537,7 @@ La desestructuración hace que tu código sea mucho más limpio y fácil de leer
 
 Ejemplo nuevo utilizando matrices. La definimos como "ganadoresLiga" que contiene tres valores de cadena "Barcelona", "Madrid", "Bilbao".  
 
-<img width="600" height="672" alt="Captura de pantalla 2025-07-10 140128" src="https://github.com/user-attachments/assets/97e8751e-ed42-495d-a02b-f05631306b4d" />
+<img width="600" alt="Captura de pantalla 2025-07-10 140128" src="https://github.com/user-attachments/assets/97e8751e-ed42-495d-a02b-f05631306b4d" />
 
 
 ~~~
