@@ -549,8 +549,71 @@ Nos da "NaN".
 
 Vamos a crear un objeto con una serie de elementos. Son jugadores de fútbol, titulares y suplentes. 
 
-![Captura de pantalla 2025-07-10 110524](https://github.com/user-attachments/assets/7b069055-0d84-4185-afac-06782627605a)
-<img src = "https://github.com/user-attachments/assets/7b069055-0d84-4185-afac-06782627605a" alt = "banquillo" width = "600">
+<img src = "https://github.com/user-attachments/assets/7b069055-0d84-4185-afac-06782627605a" alt = "banquillo" width = "600">  
+
+Vamos a poner dos delanteros y dos suplentes pero no sabemos el número determinado de suplentes que va a tener el equipo.  
+
+~~~
+const equipo = {
+  delantero : "Iniesta",
+  defensa: "Puyol",
+  suplente_1 : "Messi",
+  suplente_2 : "Pique"
+};
+~~~  
+
+Los corchetes aquí nos indican que se va a realizar la deconstrucción y esto es específico de objetos.
+
+Hemos dicho que va a haber un número variable de suplentes. No sabemos exactamente cuántos. Es una regla que va a cambiar. Aquí el **_operador de extensión _** nos va a ayudar mucho para realizar la deconstrucción.  
+
+~~~
+const {delantero, defensa,...suplentes} = equipo;
+~~~  
+
+Ponemos suplentes en el operador porque no sabemos cuántos va a haber, no es específico como el delantero y el defensa. LO que hace JavaScript es que al ver el operador se da cuenta que nos referimos a cualquier número de suplentes, buscará todo lo que queda y lo pondrá en otro objeto.  
+
+~~~
+console.log(delantero) // Nos dará "Iniesta".
+console.logCdefensa) // Nos dará "Puyol".
+console.log(suplentes) // Nos dará Object {
+                                      suplente_1 : "Messi",
+                                      suplente_2 : "Pique"
+~~~  
+
+Delantero y defensa tienen sus propios valores.  
+Suplentes se convierte en un nuevo objeto que contiene las propiedades suplente_1 y suplente_2 con sus respectivos valores.  
+
+Este patrón es muy útil para extraer propiedades específicas de un objeto mientras se agrupa el resto de las propiedades en un solo objeto, lo que es común en la manipulación de datos y la gestión de estados.
+
+Es una de las formas más comunes de usar argumentos de función cuando no sabes cuantas vas a tener y necesitas extraerlos y almacenarlos dentro de una variable.   
+
+Vamos a ver otro ejemplo para aclarar bien lo que hace el **_operador_**.  
+
+Tenemos un libro y vamos a dar información sobre él.  
+
+~~~
+const libro = {
+   titulo: " Todo muere",
+   autor: "Juan Gómez Jurado",
+   editorial: "Anna Puig",
+   publicación : 2024
+};
+const {titulo, autor,...otrosDatos} = libro;
+console.log(titulo);
+console.log(autor);
+console.log(otrosDatos);
+~~~  
+
+Primero definimos el objeto "libro" con sus propiedades. `const {titulo, autor,...otrosDatos}` es la desestructuración.
+El título y el autor van a ser variables específicas ( no van a cambiar). Pero en otrosDatos no sabemos el número exacto de elementos que queremos añadir por lo que lo añadimos con el **_operador_**. Éste recoge todas las propiedades restantes, editorial y publicación y las agrupa en un nuevo objeto llamado "otroDatos".  
+
+El resultado será:
+` Todo muere
+Juan Gómez Jurado
+{ editorial: 'Anna Puig', 'publicación': 2024 }`  
+
+
+
 
 
 
