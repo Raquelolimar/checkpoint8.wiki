@@ -528,7 +528,7 @@ Nos dará [ 1, 2, 3, 23, 10 ]
 
 Tenemos una serie de valores y queremos ver cual es el mayor. (Vamos a usar la biblioteca Math.max). Si ponemos una matriz con una serie de números y usamos el operador de extensión, va a tomar cada elemento de la matriz y lo convierte en argumento de una función.  
 
-Tenemos una matriz `[2,4,6,90,230] y la almacenamos en "total" . Si ponemos el operador, lo que hace JavaScript es que toma todo lo que está en la colección y lo convierte en un conjunto de elementos. (Pasa de ser `...[2,4,6,90,230]` a ser `2,4,6,90,230`. Ya no pasamos un sólo argumento de función, estamos pasando cinco enteros.  
+Tenemos una matriz `[2,4,6,90,230]` y la almacenamos en "total" . Si ponemos el operador, lo que hace JavaScript es que toma todo lo que está en la colección y lo convierte en un conjunto de elementos. (Pasa de ser `...[2,4,6,90,230]` a ser `2,4,6,90,230`. Ya no pasamos un sólo argumento de función, estamos pasando cinco enteros.  
 
 ~~~
 const total = [2, 4, 6, 90, 230];
@@ -544,6 +544,13 @@ console.log(Math.max(total));
 ~~~  
 
 Nos da "NaN".  
+
+* Como trabaja el operador de programación con la deconstrucción de objetos.  
+
+Vamos a crear un objeto con una serie de elementos. Son jugadores de fútbol, titulares y suplentes. 
+
+![Captura de pantalla 2025-07-10 110524](https://github.com/user-attachments/assets/7b069055-0d84-4185-afac-06782627605a)
+<img src = "https://github.com/user-attachments/assets/7b069055-0d84-4185-afac-06782627605a" alt = "banquillo" width = "600">
 
 
 
