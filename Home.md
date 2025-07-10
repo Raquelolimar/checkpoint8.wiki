@@ -455,14 +455,82 @@ Una función flecha no es más que otra manera de definir una función.
 
 ## **DECONSTRUCCIÓN DE VARIABLES**  
 
-Deconstrucción es la capacidad de intercambiar valores de variables. Antes había que crear variables temporales para simplemente cambiar los roles de las variables.  
+Deconstrucción es la capacidad de intercambiar valores de variables. Antes había que crear variables temporales para simplemente cambiar los roles de las variables. Ahora hay un modo de implementar esta tarea de manera mucho más rápida que antes.
 
 ~~~
-let persona1 = "Alba";
-let persona2 = "Ibai".  
+let jugador1 = "Alba";
+let jugador2 = "Ibai".  
 ~~~ 
 
-Una vez que asignamos un nombre a la variable persona1 no se podría intercambiar   
+LO que queremos hacer es cambiar los roles de estas variables. 
+
+![Captura de pantalla 2025-07-10 125016](https://github.com/user-attachments/assets/ee33f4fd-e7df-4c05-82e0-ab9bc40dfdb7)
+<img src= "https://github.com/user-attachments/assets/ee33f4fd-e7df-4c05-82e0-ab9bc40dfdb7" alt = "intercambio jugadores" width= "600">
+
+Una vez que asignamos un nombre a la variable persona1 no se podría intercambiar.  
+
+Como hemos dicho, antes se creaban variables temporales:  
+
+~~~
+let tempJugador1= "Alba";
+let tempJugador2= "Ibai";
+~~~  
+
+Veamos como queda nuestro código primero sin usar las variables temporales.
+~~~
+jugador1 = jugador2
+jugador2= jugador1
+
+console.log(´
+  jugador1 : ${jugador1}
+  jugador2 : ${jugador2}
+´)
+~~~  
+
+El resultado que nos daría esto es que `jugador1: "Ibai" y jugador2 : "Ibai" `. Esto no es lo que buscabamos.   
+
+Lo que hemos echo aquí es que hemos asignado al jugador 1 el rol del jugador 2 (que era Ibai) y luego al jugador 2 que era Ibai le hemos asignado el rol del jugador 1 al que acababamos de asignar Ibai. Por lo tanto ahora Ibai es jugador1 y jugador2.  
+
+La forma de arreglar esto es con las  variables temporales.  
+
+~~~
+let tempJugador1= "Alba";
+let tempJugador2= "Ibai";
+~~~  
+
+~~~
+jugador1 = tempJugador1;
+jugador2 = tempJugador2;
+~~~  
+
+El jugador 1 iría a la variable temporal 1 y el jugador 2 a la variable temporal 2. Tenemos este paso intermedio. Cada jugador toma el valor de la variable temporal y así ya no se colapsan.  
+
+
+Pero lo que queremos es cambiar los roles, por lo tanto:  
+
+~~~
+jugador1 = tempJugador2;
+jugador2 = tempJugador1;
+~~~  
+
+Ahora sí tendríamos que el jugador1 sea "Ibai" y el segundo sea "Alba"  
+
+jugador1: "Ibai"
+jugador2: "Alba".  
+
+Con JavaScript moderno nos vamos a deshacer de mucho de este código. No se necesita. Sólo tenemos que poner entre corchetes [] el código que queremos intercambiar.  
+
+~~~
+[jugadro1, jugador2] = [jugador2, jugador1]
+~~~
+Así es como se pueden intercambiar valores, esto es la "**_deconstrucción de variables_**". En una sola línea de código hemos cambiado los roles intercambiando sus valores.  
+
+Resultado es el mismo de antes:  
+jugador1: "Ibai"
+jugador2: "Alba".  
+
+![Captura de pantalla 2025-07-10 124604](https://github.com/user-attachments/assets/ee33f4fd-e7df-4c05-82e0-ab9bc40dfdb7))
+<img src = "https://github.com/user-attachments/assets/ee33f4fd-e7df-4c05-82e0-ab9bc40dfdb7" alt = " intercambio personas" width= "600">
 
 
 ## **OPERADOR DE EXTENSIÓN EN JAVASCRIPT**  
@@ -610,8 +678,8 @@ El título y el autor van a ser variables específicas ( no van a cambiar). Pero
 El resultado será:  
 
 ~~~
- Todo muere<br>
-Juan Gómez Jurado<br>
+ Todo muere
+Juan Gómez Jurado
 { editorial: 'Anna Puig', 'publicación': 2024 }
 ~~~  
 
