@@ -529,8 +529,10 @@ Resultado es el mismo de antes:
 jugador1: "Ibai"
 jugador2: "Alba".  
 
-![Captura de pantalla 2025-07-10 124604](https://github.com/user-attachments/assets/ee33f4fd-e7df-4c05-82e0-ab9bc40dfdb7))
-<img src = "https://github.com/user-attachments/assets/ee33f4fd-e7df-4c05-82e0-ab9bc40dfdb7" alt = " intercambio personas" width= "600">
+<img width="716" height="588" alt="Captura de pantalla 2025-07-10 124604" src="https://github.com/user-attachments/assets/81a0abd9-7894-40d9-9ab8-aec646d07d1a" />
+<img width="716" height="588" alt="Captura de pantalla 2025-07-10 124604" src="https://github.com/user-attachments/assets/8c2233d1-2f27-44d6-97ab-7fc7b264be06" />
+
+<img src = "" alt = " intercambio personas" width= "600">
 
 
 ## **OPERADOR DE EXTENSIÓN EN JAVASCRIPT**  
