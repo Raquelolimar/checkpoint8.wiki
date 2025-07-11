@@ -791,52 +791,100 @@ Una de las cosas más importantes de la **_POO_** es que después de crear nuest
 
 ## **PROMESA EN JAVASCRIPT**  
 
-Las **_promesas_** son la forma en que JavaScript maneja las cosas que no suceden al instante. Un ejemplo claro son cuando cargas datos en internet (tarda un poco en decirte si puedes seguir o si los datos no son correctos), pero tienes la garantía de que en el futuro (enseguida) recibirás una respuesta. Ya sea exitosa o rechazada.  
+Las **_promesas_** son la forma en que JavaScript maneja las cosas que no suceden al instante. Un ejemplo claro son cuando cargas datos en internet (tarda un poco en decirte si puedes seguir o si los datos no son correctos), pero tienes la garantía de que en el futuro (enseguida) recibirás una respuesta. Ya sea exitosa o rechazada. Las **_promesas_** tienen que ver específicamente con la experiencia de usuario.  
 
-Vamos a ver un momento en la vida real. Pedimos una hamburguesa a domicilio. Cuando haces el pedido estas creando una **_promesa_**. Le dices al restaurante lo que quieres y este te da la promesa de que te lo llevará a tu casa. La hamburguesa todavía no está hecha pero hay un compromiso de que llegará.  
+Si consultas algo en internet y la página va lenta, el usuario tiene que esperar más de lo normal o volver a la página a cargar.. esto es una mala experiencia. Para evitar que esto ocurra podemos utilizar **_promesas_**.  
 
-* Pendiente. Es el estado inicial. (La hamburguesa todavía no está echa).  
+El sistema en el que trabajan es 50/50. El 50% del tiempo se gastará pensando si la situación funciona y la promesa regresa con una respuesta y el otro 50% se gasta edificando que proceso quieres que ocurra si sale error.  
 
-* Cumplida. Todo ha salido bien, la hamburguesa ha llegado a tu casa. Tenemos un resultado exitoso.  
+Una _**promesa**_ es un objeto que representa la eventual finalización o fallo, de una operación asincrónica. Representan un valor que podría estar disponible ahora, en el futuro o nunca.   
 
-* Rechazada. La operación salió mal. No había repartidores disponibles y no te van a mandar la hamburguesa.  
+Vamos a ver un ejemplo en la vida real. Pedimos una hamburguesa a domicilio. Cuando haces el pedido estas creando una **_promesa_**. Le dices al restaurante lo que quieres y este te da la promesa de que te lo llevará a tu casa. La hamburguesa todavía no está hecha pero hay un compromiso de que llegará.  
 
-JavaScript simula este ejemplo de compromiso.  
+* Pendiente (pending). Es el estado inicial. (La hamburguesa todavía no está echa).  
+
+* Cumplida(fulfilled). Todo ha salido bien, la hamburguesa ha llegado a tu casa. Tenemos un resultado exitoso.  
+
+* Rechazada(rejected). La operación salió mal. No había repartidores disponibles y no te van a mandar la hamburguesa.  
+
+JavaScript simula este ejemplo de compromiso.   
 
 ~~~
 function pedirHamburguesa() {
   return new Promise((resolver, rechazar) => {
-    // Simulamos un tiempo de espera (la pizza se está haciendo y entregando)
     setTimeout(() => {
-      const hayRepartidor = true;
-
-      if (hayRepartidor) {
- 
-        resolver(" ¡Tu hamburguesa ha llegado!");
-      } else {
-    
-        rechazar(" Lo sentimos, no tenemos repartidores ahora.");
-      }
-    }, 2000); // Esperamos 2 segundos para simular la entrega
+         return("genial...")
+    }, 2000); // Esto indica que vamos a esperar 2 segundos para ver el resultado.
   });
 }
+    
+
 ~~~  
 
+New Promise toma los dos argumentos (resolver y rechazar) y usamos una función flecha de indicador. Al tener dos argumentos, se espera que si la promesa funciona da una cosa y sino se espera que muestre algún tipo de error.  
 
-// Ahora, vamos a "consumir" la promesa, a ver qué pasa con nuestro pedido
+Le tenemos que decir al programa que nos de algo devuelta, ya sea exitoso o si hay error.  
+
+Con setTimeout que es una función de indicador, estamos mostrando que nuestra expectativa de lo que va a ocurrir no será inmediatamente. Tardará 2 segundos en ejecutarse.
+
+~~~
 console.log("Haciendo el pedido de pizza...");
 
 pedirPizza()
   .then((mensajeDeExito) => {
-    // Si la promesa se 'resuelve' (la pizza llega), esto se ejecuta.
     console.log("¡Genial!", mensajeDeExito);
   })
   .catch((mensajeDeError) => {
-    // Si la promesa se 'rechaza' (hay un problema), esto se ejecuta.
     console.error("¡Ups!", mensajeDeError);
   });
 
-console.log("Esperando la pizza..."); // Esto se ejecuta INMEDIATAMENTE
+console.log("Esperando la pizza...");  // Esto se ejecuta INMEDIATAMENTE 
+~~~  
+Esto nos devuleve `Esperando la pizza...`.
+
+Las **_promesas_** se crean con el constructor Promise que acepta una función con dos argumentos: resolver, rechazar. Luego utilizamos los métodos **_then()_**(se ejecuta cuando la promesa se resuelve, se cumple) y **_cath()_**(se ejecuta cuando la promesa se rechaza, se produce un error y recibimos el motivo del rechazo como argumento). 
+
+Vamos a ver otro ejemplo. Tenemos una función que podemos traducir como saludo durmiente. Ponemos "new promise" con los dos argumentos de resuelto y rechazado. Si la promesa funciona nos da una cosa, (en este caso "Hello...") y si no nos dará error (Too sleety...").  
+
+Colocamos nuestra clave configurar interrupción (setTimeout) que nos ayuda a que lo que pongamos dentro de ese código se ejecutará. O para resolver la promesa con éxito o para darnos un errr. Por eso tenemos dos escenarios distintos con "setTimeout". 
+
+Por último tenemos el tiempo, 2000. Esto nos dice que el programa tardará 2 segundos en ejecutarse.  No lo hace automáticamente.  
+
+~~~
+let sleepyGreeting = new Promise((resolve, reject) => {
+    setTimeout(() => {
+        resolve("hello...")
+        
+    }, 2000);
+    setTimeout(() => {
+        reject(Error("Too sleepy..."))
+    }, 2000);
+});
+~~~  
+Ahora ponemos nuestro saludo "sleepyGreeting" y tenemos que utilizar las palabras reservadas en JavaScript **_then_** y _**catch**_.  
+
+La palabra clave **_then_** accede a los datos que son un tipo de elemento específico en este caso. Cada vez que regrese una promesa nos va a dar la cadena del principio, es decir "hello...". Este es nuestro dato.  
+
+Si todo sale bien recibiremos los datos y tendremos acceso a ellos.  
+
+Y por último tenemos el rechazo, el error. "Catch" significa que atrapa el error.  
+
+Datos es a luego (data =>then) como error es a anzuelo (err=>catch)
+~~~
+sleepyGreeting
+    .then(data => {
+        console.log(data);
+    })
+
+    .catch(err => {
+        console.error(err);
+    });  
+
+~~~   
+Si ejecutamos todo, tardará dos segundos en darnos el resultado.  
+
+
+Esto nos devuelve `hello...`.
 
 
 ## **ASYNC Y AWAIT**
