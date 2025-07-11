@@ -889,11 +889,32 @@ Esto nos devuelve `hello...`.
 
 ## **ASYNC Y AWAIT**  
 
-En JavaScript las tareas son asincrónimas. No ocurren instantáneamente. La tarea se inicia y el programa continúa ejecutando otras cosas mientras que espera que la operación asincrónoma termine.  
+En JavaScript las tareas son asincronimas. No ocurren instantáneamente. La tarea se inicia y el programa continúa ejecutando otras cosas mientras que espera que la operación asincronoma termine. 
 
-Incluso con las **_promesas_**, el código seguía siendo difícil de leer cuando hay que encadenar muchas operaciones asincromas consecutivas.  
+Incluso con las **_promesas_**, el código seguía siendo difícil de leer cuando hay que encadenar muchas operaciones asíncronas consecutivas.  
 
-Aquí es donde aparecen dos herramientas especialmente útiles. **_Async_** y **_await_**       
+Aquí es donde aparecen dos herramientas especialmente útiles. **_Async_** y **_await_**. No añaden nueva funcionalidad fundamental, sino que proporcionan una forma mucho más elegante y legible de escribir código asíncrono. Son especialmente útiles cuando se trabaja con operaciones que pueden tardar un tiempo en completarse. Te permiten escribir código asíncrono de una manera que parece síncrona, haciéndolo mucho más legible y fácil de mantener que las cadenas de .then() y .catch() de las Promesas.
+
+### **ASYNC**  
+Se utiliza para declarar una función asíncrona. Cuando la llamamos SIEMPRE devuelve una promesa. Esta se resuelve cuando la función se completa.  
+
+Permite usar **_await_**. Una función marcada con **_async_** es la única que puede usar la palabra clave "await" dentro de su código.  
+
+### **AWAIT** pausa la ejecución hasta que la "promesa" se resuelva. Nos permite hacer el proceso "Promise.then" de forma más eficiente.  
+
+Cuando pones _**await **_ delante de una Promesa, JavaScript pausa la ejecución de la función async hasta que esa Promesa se resuelva o se rechace.  
+
+
+
+Nos dan ventajas, como construir un código más sencillo y legible. Permiten escribir código asincrono de manera más lineal y fácil de entender.  
+
+Menos callbacks . Ya no es necesario anidar callbacks(funciones que se ejecutan después de que otra haya terminado su tarea) para manejar operaciones asíncronas.   
+
+Mejor manejo de errores. 
+   
+
+
+     
 
 
 
