@@ -531,7 +531,7 @@ jugador1: "Ibai"
 jugador2: "Alba".  
 
 
-<img width="600" height="588" alt="Captura de pantalla 2025-07-10 124604" src="https://github.com/user-attachments/assets/8c2233d1-2f27-44d6-97ab-7fc7b264be06" />  
+<img width="600" alt="Captura de pantalla 2025-07-10 124604" src="https://github.com/user-attachments/assets/8c2233d1-2f27-44d6-97ab-7fc7b264be06" />  
 
 La desestructuración hace que tu código sea mucho más limpio y fácil de leer, permite extraer valores de arrays u objetos y asignarlos a nuevas variables de una manera más concisa y legible.  
 
@@ -686,6 +686,9 @@ Vamos a ver otro ejemplo para aclarar bien lo que hace el **_operador_**.
 
 Tenemos un libro y vamos a dar información sobre él.  
 
+<img width="600" alt="Captura de pantalla 2025-07-10 141006" src="https://github.com/user-attachments/assets/96e27ae2-1cec-4235-af7b-0eb8beb827d1" />
+
+
 ~~~
 const libro = {
    titulo: " Todo muere",
@@ -709,6 +712,135 @@ El resultado será:
 Juan Gómez Jurado
 { editorial: 'Anna Puig', 'publicación': 2024 }
 ~~~  
+
+## **PROGRAMACIÓN ORIENTADA A OBJETOS**  
+
+Queremos construir algo, en lugar de pensar en cada línea de código por separado, la **_POO_** (programación orientada a objetos) te da una forma de organizar todo. Es un estilo de programación donde todo se organiza alrededor de elementos (_**objetos**_).  
+
+Cada "objeto" tiene una serie de características que lo definen (**datos**. Un coche tiene un color, marca,..) . También tiene un comportamiento (**acciones**). Esto es lo que el objeto puede hacer ( un coche puede acelerar, frenar..).  
+
+En lugar de tener listas de datos, y funciones separadas la _**POO**_ junta los datos con las acciones todo dentro del objeto.  
+
+La **_POO_** te ayuda a crear programas pensando en objetos del mundo real(personas, coches...) cada uno con sus características y sus habilidades. Haciendo el código más organizado y fácil de entender. 
+
+Las versiones antiguas de JavaScript no tenían los componentes de programación orientados a objetos. Las versiones modernas han implementado clases. Una **_clase_** es una lista de definiciones que dicen exactamente como debe comportarse la clase. Se pondrán los atributos para que pueda describir lo que se supone que hace la clase y el comportamiento que va a tener.  
+
+Un ejemplo es cuando tenemos una clase de usuario, cada vez que un nuevo usuario entra al sitio y se registra, el programa va a mirar en la clase de usuario.  
+
+Va a ver como debe comportarse ese usuario y luego le llevan al siguiente paso (tenemos clase de usuario, tiene un nombre de usuario, apellidos, que página quiere ver el usuario...) Lo que el programa va a hacer es que va a crear una instancia de un objeto con ese y va a ser el objeto con el que en realidad va a trabajar.  
+
+Se utilizan funciones como clases. Las clases están compuestas de toda clase de cosas.  
+
+* Las clases son plantillas para crear objetos, que a la vez, son instancias de esas clases.
+* Las clases pueden heredar propiedades y métodos de otras clases.
+* Polimorfismo. Los objetos pueden tomar diferentes formas dependiendo del contexto.
+* Encapsulación. Los objetos ocultan su implementación y exponen solo lo necesario.  
+Intentemos ver un ejemplo. Queremos tener a un perro en nuestro código. Según la **_POO_** , un perro va a tener características(datos) y puede realizar acciones(comportamiento). 
+
+Primero creamos el objeto perro:  
+
+~~~
+class Perro {
+  
+  constructor(nombre, raza) {
+    this.nombre = nombre; 
+    this.raza = raza;    
+  }
+~~~  
+
+Es comno si iríamos a construir un "perro". Esto define que cualquier perro va a tener su nombre y su raza.
+
+El constructor se ejecuta cuando creamos un nuevo "Perro". Y el código con "this" nos da las características. El nombre y la raza van a ser propios de cada nuevo perro. Cada nueva instanciación de la clase Perro. Con la _** instanciación**_ (que es una palabra clave muy importante en JavaScript) lo que hacemos es decirle a la clase que queremos crear algo que coincida con sus datos, nombre y raza. (Un perro que se llame Zuri y sea un Bichón Maltes u otro perro  que se llame Linda y sea un Pastor Alemán...)
+
+Ahora vamos a poner una acción que el perro puede hacer.  
+
+~~~
+  ladrar() {
+    console.log(`${this.nombre} dice: guau`);
+  }
+
+}
+~~~  
+
+Creamos el objeto "miPerro" a partir de la clase "Perro". Tiene sus propios datos.
+
+~~~
+const miPerro = new Perro("Zuri", "Bichón Maltes");
+console.log(`Mi perro se llama ${miPerro.nombre} y es un ${miPerro.raza}.`);
+~~~  
+
+Con esto creamos un objeto real llamado "miPerro". Y con new Perro queremos decirle a la clase Perro que instanciamos un nuevo Perro con sus respectivos datos.
+
+También podemos dar un método. Cada objeto realiza la acción con sus propios datos. En este caso, `Zuri ladra`.
+
+~~~
+miPerro.ladrar();    
+~~~  
+
+Los conceptos básicos de la programación orientada a objetos es que tenemos una clase, con objetos (que son instancias individuales) que tienen sus propios datos y comportamientos.  
+
+En JavaScript hay mucha superposición, haremos con las clases cosas igual que lo que haríamos con funciones porque en este lenguaje todo es una función, todo es un objeto.  
+
+<img width="600" alt="Captura de pantalla 2025-07-11 134235" src="https://github.com/user-attachments/assets/37fe521f-bdbb-4648-97f0-903d9a4b30a1" />
+
+
+Una de las cosas más importantes de la **_POO_** es que después de crear nuestra clase, tenemos que incluir la **_función constructor_**. Esta ejecuta todos los procesos que queramos. **_Constructor_** es una palabra clave reservada en las clases. No se requiere obligatoriamente pero es muy común, ya que es difícil que se cree una clase y no queramos hacer algo con ella enseguida. **_Constructor_** realiza las tareas básicas que queremos hacer cada vez que instanciamos una clase nueva. Porque una clase por sí sola no es nada, no podemos hacer nada con ella. Sólo nos da un conjunto de reglas y pautas para desarrollar objetos.
+
+
+    
+
+## **PROMESA EN JAVASCRIPT**  
+
+Las **_promesas_** son la forma en que JavaScript maneja las cosas que no suceden al instante. Un ejemplo claro son cuando cargas datos en internet (tarda un poco en decirte si puedes seguir o si los datos no son correctos), pero tienes la garantía de que en el futuro (enseguida) recibirás una respuesta. Ya sea exitosa o rechazada.  
+
+Vamos a ver un momento en la vida real. Pedimos una hamburguesa a domicilio. Cuando haces el pedido estas creando una **_promesa_**. Le dices al restaurante lo que quieres y este te da la promesa de que te lo llevará a tu casa. La hamburguesa todavía no está hecha pero hay un compromiso de que llegará.  
+
+* Pendiente. Es el estado inicial. (La hamburguesa todavía no está echa).  
+
+* Cumplida. Todo ha salido bien, la hamburguesa ha llegado a tu casa. Tenemos un resultado exitoso.  
+
+* Rechazada. La operación salió mal. No había repartidores disponibles y no te van a mandar la hamburguesa.  
+
+JavaScript simula este ejemplo de compromiso.  
+
+~~~
+function pedirHamburguesa() {
+  return new Promise((resolver, rechazar) => {
+    // Simulamos un tiempo de espera (la pizza se está haciendo y entregando)
+    setTimeout(() => {
+      const hayRepartidor = true;
+
+      if (hayRepartidor) {
+ 
+        resolver(" ¡Tu hamburguesa ha llegado!");
+      } else {
+    
+        rechazar(" Lo sentimos, no tenemos repartidores ahora.");
+      }
+    }, 2000); // Esperamos 2 segundos para simular la entrega
+  });
+}
+~~~  
+
+
+// Ahora, vamos a "consumir" la promesa, a ver qué pasa con nuestro pedido
+console.log("Haciendo el pedido de pizza...");
+
+pedirPizza()
+  .then((mensajeDeExito) => {
+    // Si la promesa se 'resuelve' (la pizza llega), esto se ejecuta.
+    console.log("¡Genial!", mensajeDeExito);
+  })
+  .catch((mensajeDeError) => {
+    // Si la promesa se 'rechaza' (hay un problema), esto se ejecuta.
+    console.error("¡Ups!", mensajeDeError);
+  });
+
+console.log("Esperando la pizza..."); // Esto se ejecuta INMEDIATAMENTE
+
+
+## **ASYNC Y AWAIT**
+
 
 
 
