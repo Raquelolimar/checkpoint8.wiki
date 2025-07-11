@@ -887,7 +887,13 @@ Si ejecutamos todo, tardará dos segundos en darnos el resultado.
 Esto nos devuelve `hello...`.
 
 
-## **ASYNC Y AWAIT**
+## **ASYNC Y AWAIT**  
+
+En JavaScript las tareas son asincrónimas. No ocurren instantáneamente. La tarea se inicia y el programa continúa ejecutando otras cosas mientras que espera que la operación asincrónoma termine.  
+
+Incluso con las **_promesas_**, el código seguía siendo difícil de leer cuando hay que encadenar muchas operaciones asincromas consecutivas.  
+
+Aquí es donde aparecen dos herramientas especialmente útiles. **_Async_** y **_await_**       
 
 
 
