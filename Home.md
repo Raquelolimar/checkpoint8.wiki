@@ -445,6 +445,8 @@ primerNombre es la función y pasamos un único argumento, la flecha y dentro de
 
 Toman los parámetros a la izquierda de =>, los evalúan y devuelven la expresión del lado derecho.  
 
+Esto nos dará como resultado: "IBAI".
+
 Si hay más de un argumento tienen que estar dentro de paréntesis()  
 
 ~~~
@@ -454,7 +456,11 @@ nombreCompleto = (pNombre, uNombre) => {console.log(`${pNombre} ${uNombre}`);
 
 Una función flecha no es más que otra manera de definir una función.  
 
-# **DECONSTRUCCIÓN DE VARIABLES**  
+Nos dará como resultado: "Ibai, Gonzalez".  
+
+# **DECONSTRUCCIÓN DE VARIABLES** 
+
+Es una herramienta nueva en JavaScript, permite trabajar con colecciones, poder cortar elementos de ellas, almacenarlos en variables.  
 
 Deconstrucción es la capacidad de intercambiar valores de variables. Antes había que crear variables temporales para simplemente cambiar los roles de las variables. Ahora hay un modo de implementar esta tarea de manera mucho más rápida que antes.
 
@@ -564,7 +570,7 @@ El campeón es: Barcelona
 
 Es una herramienta muy poderosa. Se puede usar en muchos de los marcos de JavaScript más populares.   
 
-La sintaxis es `...` (tres puntos seguidos por algún tipo de palabra 
+La sintaxis es `...` (tres puntos seguidos por algún tipo de palabra)
 
 El operador de extensión (spread operator) en JavaScript es una característica súper útil introducida en ES6 que te permite expandir un elemento iterable (como un array o una cadena) en lugares donde se esperan cero o más argumentos (para llamadas a funciones) o elementos (para literales de array) o pares clave-valor (para literales de objeto). 
 
@@ -784,7 +790,30 @@ En JavaScript hay mucha superposición, haremos con las clases cosas igual que l
 <img width="600" alt="Captura de pantalla 2025-07-11 134235" src="https://github.com/user-attachments/assets/37fe521f-bdbb-4648-97f0-903d9a4b30a1" />
 
 
-Una de las cosas más importantes de la **_POO_** es que después de crear nuestra clase, tenemos que incluir la **_función constructor_**. Esta ejecuta todos los procesos que queramos. **_Constructor_** es una palabra clave reservada en las clases. No se requiere obligatoriamente pero es muy común, ya que es difícil que se cree una clase y no queramos hacer algo con ella enseguida. **_Constructor_** realiza las tareas básicas que queremos hacer cada vez que instanciamos una clase nueva. Porque una clase por sí sola no es nada, no podemos hacer nada con ella. Sólo nos da un conjunto de reglas y pautas para desarrollar objetos.
+Una de las cosas más importantes de la **_POO_** es que después de crear nuestra clase, tenemos que incluir la **_función constructor_**. Esta ejecuta todos los procesos que queramos. **_Constructor_** es una palabra clave reservada en las clases. No se requiere obligatoriamente pero es muy común, ya que es difícil que se cree una clase y no queramos hacer algo con ella enseguida. **_Constructor_** realiza las tareas básicas que queremos hacer cada vez que instanciamos una clase nueva. Porque una clase por sí sola no es nada, no podemos hacer nada con ella. Sólo nos da un conjunto de reglas y pautas para desarrollar objetos.  
+
+Otro ejemplo distinto. Tenemos una clase instructor que va a tener una "función constructor" en la que incluímos "nombre" ( este "nombre" se ingresará siempre que creemos un nuevo instructor. Es parte de la clase cuando se cree una nueva, por eso tenemos que ponerlo en "This.name".  
+
+Este "name" referencia el mismo elemento dentro del objeto. Pero "this.name" referencia a la instancia del "instructor"(la clase en sí).  
+
+Cada vez que cambiemos de instancia, cambiaremos el "nombre" que se ingresará en un nuevo objeto.  
+
+~~~
+class Instructor {
+   constructor ({name}) {
+   this.name= name;
+   }
+}
+~~~  
+
+Vamos a crear un nuevo instructor con sus propios datos.  
+
+~~~
+const Ibai = new Instructor ({name: "Ibai Olivenza"})
+console.log(Ibai);
+~~~  
+
+Tenemos una variable llamada "Ibai" que es igual a instructor nuevo y dentro de ella metemos un objeto y los datos de la función constructor que era "name". Cuando programas algo nuevo debemos ingresar ese objeto(name)
 
 
     
