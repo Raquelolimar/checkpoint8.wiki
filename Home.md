@@ -454,7 +454,7 @@ nombreCompleto = (pNombre, uNombre) => {console.log(`${pNombre} ${uNombre}`);
 
 Una función flecha no es más que otra manera de definir una función.  
 
-## **DECONSTRUCCIÓN DE VARIABLES**  
+# **DECONSTRUCCIÓN DE VARIABLES**  
 
 Deconstrucción es la capacidad de intercambiar valores de variables. Antes había que crear variables temporales para simplemente cambiar los roles de las variables. Ahora hay un modo de implementar esta tarea de manera mucho más rápida que antes.
 
@@ -560,7 +560,7 @@ El campeón es: Barcelona
 
 
 
-## **OPERADOR DE EXTENSIÓN EN JAVASCRIPT**  
+# **OPERADOR DE EXTENSIÓN EN JAVASCRIPT**  
 
 Es una herramienta muy poderosa. Se puede usar en muchos de los marcos de JavaScript más populares.   
 
@@ -713,7 +713,7 @@ Juan Gómez Jurado
 { editorial: 'Anna Puig', 'publicación': 2024 }
 ~~~  
 
-## **PROGRAMACIÓN ORIENTADA A OBJETOS**  
+# **PROGRAMACIÓN ORIENTADA A OBJETOS**  
 
 Queremos construir algo, en lugar de pensar en cada línea de código por separado, la **_POO_** (programación orientada a objetos) te da una forma de organizar todo. Es un estilo de programación donde todo se organiza alrededor de elementos (_**objetos**_).  
 
@@ -789,7 +789,7 @@ Una de las cosas más importantes de la **_POO_** es que después de crear nuest
 
     
 
-## **PROMESA EN JAVASCRIPT**  
+# **PROMESA EN JAVASCRIPT**  
 
 Las **_promesas_** son la forma en que JavaScript maneja las cosas que no suceden al instante. Un ejemplo claro son cuando cargas datos en internet (tarda un poco en decirte si puedes seguir o si los datos no son correctos), pero tienes la garantía de que en el futuro (enseguida) recibirás una respuesta. Ya sea exitosa o rechazada. Las **_promesas_** tienen que ver específicamente con la experiencia de usuario.  
 
@@ -887,7 +887,7 @@ Si ejecutamos todo, tardará dos segundos en darnos el resultado.
 Esto nos devuelve `hello...`.
 
 
-## **ASYNC Y AWAIT**  
+# **ASYNC Y AWAIT**  
 
 En JavaScript las tareas son asincronimas. No ocurren instantáneamente. La tarea se inicia y el programa continúa ejecutando otras cosas mientras que espera que la operación asincronoma termine. 
 
@@ -910,7 +910,13 @@ Nos dan ventajas, como construir un código más sencillo y legible. Permiten es
 
 Menos callbacks . Ya no es necesario anidar callbacks(funciones que se ejecutan después de que otra haya terminado su tarea) para manejar operaciones asíncronas.   
 
-Mejor manejo de errores. 
+Mejor manejo de errores.  
+
+Resumen:  
+
+_**async**_ convierte una función en una "función especial" que sabe cómo manejar Promesas.
+
+_**await**_ solo se puede usar dentro de esas funciones async. Lo que hace es pausar la función async hasta que la Promesa que tiene al lado termine. 
    
 
 
