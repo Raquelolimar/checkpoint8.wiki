@@ -957,7 +957,40 @@ Resumen:
 
 _**async**_ convierte una función en una "función especial" que sabe cómo manejar Promesas.
 
-_**await**_ solo se puede usar dentro de esas funciones async. Lo que hace es pausar la función async hasta que la Promesa que tiene al lado termine. 
+_**await**_ solo se puede usar dentro de esas funciones async. Lo que hace es pausar la función async hasta que la Promesa que tiene al lado termine.  
+
+~~~
+function obtenerDatosTardios() {
+  return new Promise(resolve => {
+    setTimeout(() => {
+      resolve("¡Datos obtenidos después de un retraso!");
+    }, 2000); // 2 segundos
+  });
+async function mostrarDatos() {
+  console.log("1. Iniciando la operación...");
+~~~  
+
+Ahora vamos a poner **_await_** que va a pausar la ejecución de la función "mostrarDatos", hasta que la promesa se resuelva. 
+
+~~~
+  const mensaje = await obtenerDatosTardios();
+
+  console.log("2. Mensaje recibido:", mensaje);
+
+  console.log("3. La función 'mostrarDatos' ha terminado.");
+}
+
+~~~  
+
+Ahora llamamos a la función.  
+
+~~~
+mostrarDatos();
+
+console.log("4. Este mensaje aparece inmediatamente, ya que 'mostrarDatos' no bloquea.");
+~~~  
+
+Este mensaje (4) aparecerá antes que el mensaje "2" y "3", porque 'mostrarDatos' es asíncrona y permite que el resto del código se ejecute. 
    
 
 
