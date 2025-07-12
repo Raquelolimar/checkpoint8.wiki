@@ -783,6 +783,8 @@ También podemos dar un método. Cada objeto realiza la acción con sus propios 
 miPerro.ladrar();    
 ~~~  
 
+Esto nos dará como resultado `Mi perro se llama Zuri y es un Bichón Maltes`. `Zuri dice: guau`.
+
 Los conceptos básicos de la programación orientada a objetos es que tenemos una clase, con objetos (que son instancias individuales) que tienen sus propios datos y comportamientos.  
 
 En JavaScript hay mucha superposición, haremos con las clases cosas igual que lo que haríamos con funciones porque en este lenguaje todo es una función, todo es un objeto.  
@@ -813,7 +815,15 @@ const Ibai = new Instructor ({name: "Ibai Olivenza"})
 console.log(Ibai);
 ~~~  
 
-Tenemos una variable llamada "Ibai" que es igual a instructor nuevo y dentro de ella metemos un objeto y los datos de la función constructor que era "name". Cuando programas algo nuevo debemos ingresar ese objeto(name)
+Tenemos una variable llamada "Ibai" que es igual a instructor nuevo y dentro de ella metemos un objeto y los datos de la función constructor que era "name". Cuando programas algo nuevo debemos ingresar ese objeto(name).  
+
+"Ibai" es un objeto que se considera una instancia de la clase "instructor".   
+
+Esto nos daría como resultado : `Instructor { name: 'Ibai Genial' }`.   
+
+Si pondríamos `console.log(Ibai.name);` Nos daría: `Ibai Olivenza`.  
+
+ 
 
 
     
@@ -920,7 +930,7 @@ Esto nos devuelve `hello...`.
 
 # **ASYNC Y AWAIT**  
 
-En JavaScript las tareas son asincronimas. No ocurren instantáneamente. La tarea se inicia y el programa continúa ejecutando otras cosas mientras que espera que la operación asincronoma termine. 
+En JavaScript las tareas son asincronimas. No ocurren instantáneamente. La tarea se inicia y el programa continúa ejecutando otras cosas mientras que espera que la operación asincronima termine. 
 
 Incluso con las **_promesas_**, el código seguía siendo difícil de leer cuando hay que encadenar muchas operaciones asíncronas consecutivas.  
 
@@ -933,7 +943,7 @@ Permite usar **_await_**. Una función marcada con **_async_** es la única que 
 
 ### **AWAIT** pausa la ejecución hasta que la "promesa" se resuelva. Nos permite hacer el proceso "Promise.then" de forma más eficiente.  
 
-Cuando pones _**await **_ delante de una Promesa, JavaScript pausa la ejecución de la función async hasta que esa Promesa se resuelva o se rechace.  
+Cuando pones _**await **_ delante de una Promesa, JavaScript pausa la ejecución de la función _**async**_ hasta que esa Promesa se resuelva o se rechace.  
 
 
 
