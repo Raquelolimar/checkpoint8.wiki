@@ -941,7 +941,9 @@ Se utiliza para declarar una función asíncrona. Cuando la llamamos SIEMPRE dev
 
 Permite usar **_await_**. Una función marcada con **_async_** es la única que puede usar la palabra clave "await" dentro de su código.  
 
-### **AWAIT** pausa la ejecución hasta que la "promesa" se resuelva. Nos permite hacer el proceso "Promise.then" de forma más eficiente.  
+### **AWAIT**   
+
+Pausa la ejecución hasta que la "promesa" se resuelva. Nos permite hacer el proceso "Promise.then" de forma más eficiente.  
 
 Cuando pones _**await **_ delante de una Promesa, JavaScript pausa la ejecución de la función _**async**_ hasta que esa Promesa se resuelva o se rechace.  
 
