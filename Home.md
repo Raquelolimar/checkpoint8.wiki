@@ -809,6 +809,8 @@ Vamos a ver un ejemplo en la vida real. Pedimos una hamburguesa a domicilio. Cua
 
 JavaScript simula este ejemplo de compromiso.   
 
+<img width="600" alt="Captura de pantalla 2025-07-12 025821" src="https://github.com/user-attachments/assets/bc830c29-f287-4cf9-84ed-8859a8d6cd25" />
+
 ~~~
 function pedirHamburguesa() {
   return new Promise((resolver, rechazar) => {
@@ -828,9 +830,9 @@ Le tenemos que decir al programa que nos de algo devuelta, ya sea exitoso o si h
 Con setTimeout que es una función de indicador, estamos mostrando que nuestra expectativa de lo que va a ocurrir no será inmediatamente. Tardará 2 segundos en ejecutarse.
 
 ~~~
-console.log("Haciendo el pedido de pizza...");
+console.log("Haciendo el pedido de hamburguesa...");
 
-pedirPizza()
+pedirHamburguesa()
   .then((mensajeDeExito) => {
     console.log("¡Genial!", mensajeDeExito);
   })
@@ -838,9 +840,9 @@ pedirPizza()
     console.error("¡Ups!", mensajeDeError);
   });
 
-console.log("Esperando la pizza...");  // Esto se ejecuta INMEDIATAMENTE 
+console.log("Esperando la hamburguesa...");  // Esto se ejecuta INMEDIATAMENTE 
 ~~~  
-Esto nos devuleve `Esperando la pizza...`.
+Esto nos devuleve `Esperando la hamburguesa...`.
 
 Las **_promesas_** se crean con el constructor Promise que acepta una función con dos argumentos: resolver, rechazar. Luego utilizamos los métodos **_then()_**(se ejecuta cuando la promesa se resuelve, se cumple) y **_cath()_**(se ejecuta cuando la promesa se rechaza, se produce un error y recibimos el motivo del rechazo como argumento). 
 
