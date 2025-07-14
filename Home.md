@@ -997,7 +997,10 @@ console.log("4. Este mensaje aparece inmediatamente, ya que 'mostrarDatos' no bl
 
 Este mensaje (4) aparecerá antes que el mensaje "2" y "3", porque 'mostrarDatos' es asíncrona y permite que el resto del código se ejecute. 
 
+
 Vamos a mostrar otro ejemplo. Vamos a construir una variable con una función flecha sin argumentos y dentro pondremos una promesa con un temporizador.  
+
+<img width="600" alt="Captura de pantalla 2025-07-14 230005" src="https://github.com/user-attachments/assets/3bce79c7-bb6a-4fa2-aaaf-ea5c8a64a0f8" />
 
 ~~~
 const registro= () => {
