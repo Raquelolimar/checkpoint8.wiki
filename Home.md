@@ -980,7 +980,7 @@ Ahora vamos a poner **_await_** que va a pausar la ejecución de la función "mo
 ~~~
   const mensaje = await obtenerDatosTardios();
 
-  console.log("2. Mensaje recibido:", mensaje);
+  console.log("2. Mensaje recibido.");
 
   console.log("3. La función 'mostrarDatos' ha terminado.");
 }
@@ -992,7 +992,7 @@ Ahora llamamos a la función.
 ~~~
 mostrarDatos();
 
-console.log("4. Este mensaje aparece inmediatamente, ya que 'mostrarDatos' no bloquea.");
+console.log("4. Este mensaje aparece inmediatamente...");
 ~~~  
 
 Este mensaje (4) aparecerá antes que el mensaje "2" y "3", porque 'mostrarDatos' es asíncrona y permite que el resto del código se ejecute. 
@@ -1000,9 +1000,10 @@ Esto nos dará:
 
 ~~~
 1. Iniciando la operación...
-4. Este mensaje aparece inmediatamente, ya que 'mostrarDatos' no bloquea.
-2. Mensaje recibido: ¡Datos obtenidos después de un retraso!
+4. Este mensaje aparece inmediatamente.
+2. Mensaje recibido.
 3. La función 'mostrarDatos' ha terminado.
+~~~
 
 
 Vamos a mostrar otro ejemplo. Vamos a construir una variable con una función flecha sin argumentos y dentro pondremos una promesa con un temporizador.  
@@ -1011,8 +1012,8 @@ Vamos a mostrar otro ejemplo. Vamos a construir una variable con una función fl
 
 ~~~
 const registro= () => {
-  return new Promise(resolve, eject) => {
-  setTimeOut(() => {
+  return new Promise((resolve, reject) => {
+  setTimeout(() => {
   resolve("Usuario registrado...");
   } , 2000);
  });
@@ -1032,8 +1033,8 @@ Pero antes de que un usuario se registre hay que actualizar su cuenta.
 
 ~~~
 const actualizarCuenta= () => {
-  return new Promise(resolve,eject) => {
-  setTimeOut(() => {
+  return new Promise((resolve, reject) => {
+  setTimeout(() => {
   resolve("Actualizando último registro...");
   } , 2000);
  });
@@ -1048,7 +1049,7 @@ Por este motivo son útiles **_async y await_** . Vamos a crear la función que 
 
 ~~~
 async function actividadesRegistro () {
-  const devolverReidtro= await registro();
+  const devolverRegistro= await registro();
   }
 console.log(devolverRegistro);
 ~~~  
@@ -1102,7 +1103,13 @@ actividadesRegistro(registro(), actualizarCuenta());
 
 Vemos que aquí los argumentos se vuelven a convertir en funciones. Envolvemos todo en esas dos funciones. Como devuelven "promesas" se pueden tratar igual.  
 
-Lo que van a hacer **_async y await_** es que envuelven todo el proceso y en lugar de esperar 2 segundos para ejecutar una y otros dos para la siguiente, no muestra nada en la pantalla hasta que los dos procesos estén completados.
+Lo que van a hacer **_async y await_** es que envuelven todo el proceso y en lugar de esperar 2 segundos para ejecutar una y otros dos para la siguiente, no muestra nada en la pantalla hasta que los dos procesos estén completados.  
+ 
+~~~
+Usuario registrado...
+Actualizando último registro...
+¡Proceso completo!
+~~~
 
 
    
