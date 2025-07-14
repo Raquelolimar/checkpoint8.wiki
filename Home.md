@@ -932,6 +932,9 @@ Esto nos devuelve `hello...`.
 
 En JavaScript las tareas son asincronimas. No ocurren instantáneamente. La tarea se inicia y el programa continúa ejecutando otras cosas mientras que espera que la operación asincronima termine. 
 
+El problema más importante al que se enfrentan estas dos herramientas es la "devolución de llamadas".   
+
+
 Incluso con las **_promesas_**, el código seguía siendo difícil de leer cuando hay que encadenar muchas operaciones asíncronas consecutivas.  
 
 Aquí es donde aparecen dos herramientas especialmente útiles. **_Async_** y **_await_**. No añaden nueva funcionalidad fundamental, sino que proporcionan una forma mucho más elegante y legible de escribir código asíncrono. Son especialmente útiles cuando se trabaja con operaciones que pueden tardar un tiempo en completarse. Te permiten escribir código asíncrono de una manera que parece síncrona, haciéndolo mucho más legible y fácil de mantener que las cadenas de .then() y .catch() de las Promesas.
@@ -993,6 +996,74 @@ console.log("4. Este mensaje aparece inmediatamente, ya que 'mostrarDatos' no bl
 ~~~  
 
 Este mensaje (4) aparecerá antes que el mensaje "2" y "3", porque 'mostrarDatos' es asíncrona y permite que el resto del código se ejecute. 
+
+Vamos a mostrar otro ejemplo. Vamos a construir una variable con una función flecha sin argumentos y dentro pondremos una promesa con un temporizador.  
+
+~~~
+const registro= () => {
+  return new Promise(resolve, eject) => {
+  setTimeOut(() => {
+  resolve("Usuario registrado...");
+  } , 2000);
+ });
+}
+~~~  
+
+Esto realmente nos valdría para comunicarse con una base de datos y devolver información del usuario.  
+
+Esta será la función de registro, devuelve una promesa y nos ejecutamos ningún rechazo.  
+
+Pero antes de que un usuario se registre hay que actualizar su cuenta.  
+
+~~~
+const actualizarCuenta= () => {
+  return new Promise(resolve,eject) => {
+  setTimeOut(() => {
+  resolve("Actualizando último registro...");
+  } , 2000);
+ });
+}
+~~~  
+
+Esta es una función para actualizar la cuenta. Como puedes ver, es prácticamente idéntica a la anterior.  
+
+Esto es lo que se comunicaría a la base de datos. Por lo tanto, ambas funciones necesitan suceder de manera secuencial. Si actualizar cuenta ocurre antes del registro, nos daría error. Primero hay que pasar los datos del registro y verificarlos antes de actualizar su cuenta.  
+
+Por este motivo son útiles **_async y await_** . Vamos a crear la función que tiene que empezar con la palabra **_aysnc_** y luego la declaración que vayamos a dar ( que este caso será "actividades de registro"). Como es una función normal dentro pondremos la variable "devolver registro" y la igualamos a **_await_** registro.  
+
+~~~
+async function actividadesRegistro () {
+  const devolverReidtro= await registro();
+  }
+console.log(devolverRegistro);
+~~~  
+
+Esto llama a la primera función que hemos creado. Al poner **_await_** le estamos diciendo que no haga nada hasta que la "promesa" se haya completado.  
+
+Cuando se complete nos dará `Usuario registrado...`. Nos daría datos como el nombre. apellido, mail...  
+
+Ahora tendríamos que llamar a la función para que esto se lleve acabo.  
+
+~~~
+actividadesRegistro();
+~~~  
+
+Esto nos devolvería `Usuario registrado...`.  
+
+Ahora hay que hacer lo mismo para la segunda función (actualizar cuenta).  
+
+~~~
+const devolverActualizarCuenta = await actualizarCuenta();
+console.log(devolverActualizarCuenta);
+~~~  
+
+Hemos creado una especie de lista para ver cuando queremos que estos procesos ocurra y el orden.  
+
+Primero aparecerá `Usuario registrado...` y dos segundos después aparecerá ` Actualizar cuenta...`.  
+
+No podemos actualizar una cuenta antes de que un usuario inicie sesión.       
+
+
    
 
 
