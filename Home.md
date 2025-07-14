@@ -969,7 +969,7 @@ function obtenerDatosTardios() {
   return new Promise(resolve => {
     setTimeout(() => {
       resolve("¡Datos obtenidos después de un retraso!");
-    }, 2000); // 2 segundos
+    }, 2000); 
   });
 async function mostrarDatos() {
   console.log("1. Iniciando la operación...");
@@ -996,11 +996,18 @@ console.log("4. Este mensaje aparece inmediatamente, ya que 'mostrarDatos' no bl
 ~~~  
 
 Este mensaje (4) aparecerá antes que el mensaje "2" y "3", porque 'mostrarDatos' es asíncrona y permite que el resto del código se ejecute. 
+Esto nos dará:  
+
+~~~
+1. Iniciando la operación...
+4. Este mensaje aparece inmediatamente, ya que 'mostrarDatos' no bloquea.
+2. Mensaje recibido: ¡Datos obtenidos después de un retraso!
+3. La función 'mostrarDatos' ha terminado.
 
 
 Vamos a mostrar otro ejemplo. Vamos a construir una variable con una función flecha sin argumentos y dentro pondremos una promesa con un temporizador.  
 
-<img width="600" alt="Captura de pantalla 2025-07-14 230005" src="https://github.com/user-attachments/assets/3bce79c7-bb6a-4fa2-aaaf-ea5c8a64a0f8" />
+
 
 ~~~
 const registro= () => {
@@ -1013,6 +1020,11 @@ const registro= () => {
 ~~~  
 
 Esto realmente nos valdría para comunicarse con una base de datos y devolver información del usuario.  
+
+
+<img width="600" alt="Captura de pantalla 2025-07-14 230005" src="https://github.com/user-attachments/assets/3bce79c7-bb6a-4fa2-aaaf-ea5c8a64a0f8" />  
+
+
 
 Esta será la función de registro, devuelve una promesa y nos ejecutamos ningún rechazo.  
 
