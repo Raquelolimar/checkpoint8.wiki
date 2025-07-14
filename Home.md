@@ -1061,7 +1061,33 @@ Hemos creado una especie de lista para ver cuando queremos que estos procesos oc
 
 Primero aparecerá `Usuario registrado...` y dos segundos después aparecerá ` Actualizar cuenta...`.  
 
-No podemos actualizar una cuenta antes de que un usuario inicie sesión.       
+No podemos actualizar una cuenta antes de que un usuario inicie sesión. 
+
+También puede darse el caso que quieras que todo se ejecute a la vez, en lugar de que uno ocurra y luego el otro). Para eso existen los **_cierres_** .  
+
+Al poner **_aysnc y await_** en un programa y combinarlos con los **_cierres_** podemos controlar cuando se ejecutan todos los procesos.  
+
+Para realizar esto, lo único que hay que hacer es crear argumentos dentro de la función.  
+
+~~~
+async function actividadesRegistro(registro, actualizarCuenta){
+ const devolverRegistro=  await M;
+  console.log(devolverRegistro);
+ const devolverActualizarCuenta= await actualizarCuenta;
+   console.log(devolverActualizarCuenta);
+~~~  
+
+En la función hemos añadido los dos argumentos que necesitamos y en la herramienta **_await_** simplemente podemos poner cualquier letra o palabra, pero siempre sin paréntesis() porque ahora es un argumento, no una función.  
+
+Ahora tenemos que llamar a la función para que nos dé un resultado.  
+
+~~~
+actividadesRegistro(registro(), actualizarCuenta());
+~~~  
+
+Vemos que aquí los argumentos se vuelven a convertir en funciones. Envolvemos todo en esas dos funciones. Como devuelven "promesas" se pueden tratar igual.  
+
+Lo que van a hacer **_async y await_** es que envuelven todo el proceso y en lugar de esperar 2 segundos para ejecutar una y otros dos para la siguiente, no muestra nada en la pantalla hasta que los dos procesos estén completados.
 
 
    
