@@ -1108,7 +1108,7 @@ actividadesRegistro(registro(), actualizarCuenta());
 Vemos que aquí los argumentos se vuelven a convertir en funciones. Envolvemos todo en esas dos funciones. Como devuelven "promesas" se pueden tratar igual.  
 
 
-<img src= "https://github.com/user-attachments/assets/a6b6c937-c37f-4ce0-8baf-0ed6aa85a219" alt="esperar" width= "500"> 
+<img src= "https://github.com/user-attachments/assets/a6b6c937-c37f-4ce0-8baf-0ed6aa85a219" alt="esperar" width= "300" weigth="300"> 
 
 Lo que van a hacer **_async y await_** es que envuelven todo el proceso y en lugar de esperar 2 segundos para ejecutar una y otros dos para la siguiente, no muestra nada en la pantalla hasta que los dos procesos estén completados.  
  
