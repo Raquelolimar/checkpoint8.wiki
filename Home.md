@@ -1021,6 +1021,8 @@ const registro= () => {
 ~~~  
 
 Esto realmente nos valdría para comunicarse con una base de datos y devolver información del usuario.  
+nshot_20250715_135309_es vithas app pro](https://github.com/user-attachments/assets/a6b6c937-c37f-4ce0-8baf-0ed6aa85a219)
+
 
 
 <img width="600" alt="Captura de pantalla 2025-07-14 230005" src="https://github.com/user-attachments/assets/3bce79c7-bb6a-4fa2-aaaf-ea5c8a64a0f8" />  
@@ -1103,9 +1105,11 @@ Ahora tenemos que llamar a la función para que nos dé un resultado.
 actividadesRegistro(registro(), actualizarCuenta());
 ~~~  
 
-Vemos que aquí los argumentos se vuelven a convertir en funciones. Envolvemos todo en esas dos funciones. Como devuelven "promesas" se pueden tratar igual. 
+Vemos que aquí los argumentos se vuelven a convertir en funciones. Envolvemos todo en esas dos funciones. Como devuelven "promesas" se pueden tratar igual.  
 
-<img src= "https://github.com/user-athttps://github.com/user-attachments/assets/ae22488b-e749-4d3a-8675-03e855a36fb4" alt="esperar" width= "500"> 
+![Screenshot_20250715_135309_es vithas app pro](https://github.com/user-attachments/assets/a6b6c937-c37f-4ce0-8baf-0ed6aa85a219)
+
+<img src= "https://github.com/user-attachments/assets/a6b6c937-c37f-4ce0-8baf-0ed6aa85a219" alt="esperar" width= "500"> 
 
 Lo que van a hacer **_async y await_** es que envuelven todo el proceso y en lugar de esperar 2 segundos para ejecutar una y otros dos para la siguiente, no muestra nada en la pantalla hasta que los dos procesos estén completados.  
  
