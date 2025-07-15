@@ -1060,7 +1060,6 @@ Cuando se complete nos dará `Usuario registrado...`. Nos daría datos como el n
 
 Ahora tendríamos que llamar a la función para que esto se lleve acabo.  
 
-![Screenshot_20250715_135309_es vithas app pro](https://github.com/user-attachments/assets/ae22488b-e749-4d3a-8675-03e855a36fb4)
 <img src= "https://github.com/user-attachments/assets/ae22488b-e749-4d3a-8675-03e855a36fb4" alt= "espera" width= "600">
 ~~~
 actividadesRegistro();
