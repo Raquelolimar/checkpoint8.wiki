@@ -1059,8 +1059,7 @@ Esto llama a la primera función que hemos creado. Al poner **_await_** le estam
 Cuando se complete nos dará `Usuario registrado...`. Nos daría datos como el nombre. apellido, mail...  
 
 Ahora tendríamos que llamar a la función para que esto se lleve acabo.  
-
-<img src= "https://github.com/user-athttps://github.com/user-attachments/assets/ae22488b-e749-4d3a-8675-03e855a36fb4" width= "500">  
+  
 
 
 ~~~
@@ -1104,7 +1103,9 @@ Ahora tenemos que llamar a la función para que nos dé un resultado.
 actividadesRegistro(registro(), actualizarCuenta());
 ~~~  
 
-Vemos que aquí los argumentos se vuelven a convertir en funciones. Envolvemos todo en esas dos funciones. Como devuelven "promesas" se pueden tratar igual.  
+Vemos que aquí los argumentos se vuelven a convertir en funciones. Envolvemos todo en esas dos funciones. Como devuelven "promesas" se pueden tratar igual. 
+
+<img src= "https://github.com/user-athttps://github.com/user-attachments/assets/ae22488b-e749-4d3a-8675-03e855a36fb4" width= "500"> 
 
 Lo que van a hacer **_async y await_** es que envuelven todo el proceso y en lugar de esperar 2 segundos para ejecutar una y otros dos para la siguiente, no muestra nada en la pantalla hasta que los dos procesos estén completados.  
  
