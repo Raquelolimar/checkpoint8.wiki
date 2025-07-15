@@ -1060,7 +1060,9 @@ Cuando se complete nos dará `Usuario registrado...`. Nos daría datos como el n
 
 Ahora tendríamos que llamar a la función para que esto se lleve acabo.  
 
-<img src= "https://github.com/user-attachments/assets/ae22488b-e749-4d3a-8675-03e855a36fb4" alt= "espera" width= "600">
+<img src= "https://github.com/user-athttps://github.com/user-attachments/assets/ae22488b-e749-4d3a-8675-03e855a36fb4" width= "500">  
+
+
 ~~~
 actividadesRegistro();
 ~~~  
