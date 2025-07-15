@@ -1107,7 +1107,6 @@ actividadesRegistro(registro(), actualizarCuenta());
 
 Vemos que aquí los argumentos se vuelven a convertir en funciones. Envolvemos todo en esas dos funciones. Como devuelven "promesas" se pueden tratar igual.  
 
-![Screenshot_20250715_135309_es vithas app pro](https://github.com/user-attachments/assets/a6b6c937-c37f-4ce0-8baf-0ed6aa85a219)
 
 <img src= "https://github.com/user-attachments/assets/a6b6c937-c37f-4ce0-8baf-0ed6aa85a219" alt="esperar" width= "500"> 
 
